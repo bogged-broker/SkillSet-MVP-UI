@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Daily Focus | Spark App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f48c25",
+              "background-light": "#f8f7f5",
+              "background-dark": "#221910",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body { font-family: 'Plus Jakarta Sans', sans-serif; }
+      .material-symbols-outlined { font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-primary/10">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center rounded-full bg-primary/10 cursor-pointer">
+<span class="material-symbols-outlined">menu</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Daily Focus</h2>
+<div class="text-primary flex size-10 shrink-0 items-center justify-center rounded-full bg-primary/10 cursor-pointer">
+<span class="material-symbols-outlined">notifications</span>
+</div>
+</header>
+<main class="max-w-md mx-auto pb-32">
+<!-- Profile Section -->
+<section class="flex p-6 flex-col items-center">
+<div class="relative mb-4">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full h-28 w-28 border-4 border-primary/20 p-1" data-alt="Close-up portrait of a smiling young man" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCha3I80X8aFaJzm2WNsrXyhkwYNJP08iMNNRKjG7WjW8j5XvfBJZXWkt6tfnpkntDnKoI7VnHvQ9lLp8X-rTMBvT_JcYK-qkNM_5kDdD-NtkgslhosREXQflw1bSjz92ynME25TrLMQNU7cci2XaDiG0sW4EMDCmodyGPl49F6g5XKndM_k1lyMXXXVRjp6-cYzRq7p5fvUhZ3V7qt8UY9wnOfgWSiY4OCkGiqycRK5oZlC3_4kV835UPOGiHASkjuAk35deKL2w");'>
+</div>
+<div class="absolute bottom-1 right-1 bg-primary text-white p-1 rounded-full border-2 border-background-light dark:border-background-dark flex items-center justify-center">
+<span class="material-symbols-outlined text-[16px]">bolt</span>
+</div>
+</div>
+<div class="text-center">
+<h1 class="text-slate-900 dark:text-slate-100 text-2xl font-extrabold leading-tight tracking-tight">Good morning, Alex</h1>
+<div class="flex items-center justify-center gap-2 mt-1">
+<span class="material-symbols-outlined text-primary text-sm">local_fire_department</span>
+<p class="text-primary font-semibold text-sm">Day 12 of your Discipline streak</p>
+</div>
+</div>
+</section>
+<!-- Progress Tracker -->
+<section class="px-6 py-4">
+<div class="bg-white dark:bg-background-dark/50 rounded-xl p-5 shadow-sm border border-primary/5">
+<div class="flex justify-between items-center mb-3">
+<p class="text-slate-900 dark:text-slate-100 font-bold">Daily Goal</p>
+<span class="bg-primary/10 text-primary px-2 py-1 rounded text-xs font-bold uppercase tracking-wider">3/4 Done</span>
+</div>
+<div class="h-3 w-full rounded-full bg-primary/10 overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500" style="width: 75%;"></div>
+</div>
+<p class="text-primary/80 text-xs font-medium mt-3 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">celebration</span>
+                    Almost there! Complete one more to reach your peak.
+                </p>
+</div>
+</section>
+<!-- Curated Challenge Card -->
+<section class="px-6 pt-4">
+<div class="mb-4">
+<h3 class="text-slate-900 dark:text-slate-100 tracking-tight text-xl font-extrabold leading-tight mb-2">
+                    Today's Curated Challenge
+                </h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">
+                    Since you're focusing on <span class="text-primary font-bold">Discipline</span>, here's a challenge tailored to sharpen your focus.
+                </p>
+</div>
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-br from-primary to-orange-600 p-6 text-white shadow-lg shadow-primary/20">
+<div class="relative z-10">
+<div class="flex justify-between items-start mb-4">
+<span class="bg-white/20 backdrop-blur-sm px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Mastery Task</span>
+<span class="material-symbols-outlined text-white/80">fitness_center</span>
+</div>
+<h4 class="text-xl font-bold mb-2">The "Deep Work" Sprint</h4>
+<p class="text-white/90 text-sm mb-6 leading-relaxed">
+                        Commit to 45 minutes of uninterrupted focus on your most difficult task. No phone, no notifications, pure execution.
+                    </p>
+<button class="w-full bg-white text-primary font-bold py-3 rounded-lg shadow-md hover:bg-slate-50 active:scale-95 transition-all">
+                        Accept Challenge
+                    </button>
+</div>
+<!-- Abstract pattern background -->
+<div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-10 -mt-10 blur-2xl"></div>
+<div class="absolute bottom-0 left-0 w-24 h-24 bg-black/10 rounded-full -ml-8 -mb-8 blur-xl"></div>
+</div>
+</section>
+<!-- Secondary Tasks -->
+<section class="px-6 py-6">
+<h4 class="text-slate-900 dark:text-slate-100 font-bold mb-4">Up Next</h4>
+<div class="space-y-3">
+<div class="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-background-dark/40 border border-primary/5">
+<div class="size-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">self_improvement</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-bold text-sm">Morning Meditation</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">10 minutes • Discipline +2</p>
+</div>
+<span class="material-symbols-outlined text-slate-300">chevron_right</span>
+</div>
+<div class="flex items-center gap-4 p-4 rounded-xl bg-white dark:bg-background-dark/40 border border-primary/5 opacity-60">
+<div class="size-10 rounded-lg bg-emerald-100 flex items-center justify-center text-emerald-600">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div class="flex-1">
+<p class="text-slate-900 dark:text-slate-100 font-bold text-sm">Hydrate: 500ml</p>
+<p class="text-slate-500 dark:text-slate-400 text-xs">Completed at 8:45 AM</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 z-20 border-t border-primary/10 bg-background-light dark:bg-background-dark px-4 pb-6 pt-2 max-w-md mx-auto">
+<div class="flex gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-[10px] font-bold leading-normal tracking-wider uppercase">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">explore</span>
+</div>
+<p class="text-[10px] font-medium leading-normal tracking-wider uppercase">Journey</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">bar_chart</span>
+</div>
+<p class="text-[10px] font-medium leading-normal tracking-wider uppercase">Stats</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-[10px] font-medium leading-normal tracking-wider uppercase">Profile</p>
+</a>
+</div>
+</nav>
+</body></html>

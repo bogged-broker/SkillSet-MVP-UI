@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Spark - First Challenge</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="text-primary flex size-12 shrink-0 items-center justify-start">
+<span class="material-symbols-outlined text-3xl">auto_awesome</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Spark</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex size-10 cursor-pointer items-center justify-center rounded-xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined">help_outline</span>
+</button>
+</div>
+</div>
+<!-- Hero Content -->
+<main class="flex-1 flex flex-col items-center px-6 py-8">
+<div class="text-center mb-10">
+<span class="inline-block px-3 py-1 bg-primary/10 text-primary text-xs font-bold tracking-widest uppercase rounded-full mb-4">Day 1: The Beginning</span>
+<h1 class="text-slate-900 dark:text-slate-100 tracking-tight text-3xl font-extrabold leading-tight mb-3">Your Journey Starts Now</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed">The wait is over. Consistency is key to lasting change. Are you ready for your first daily Spark?</p>
+</div>
+<!-- Mysterious Locked Card -->
+<div class="relative w-full max-w-sm group">
+<!-- Glowing Aura -->
+<div class="absolute -inset-1 bg-gradient-to-r from-primary via-orange-400 to-primary opacity-30 blur-2xl rounded-xl"></div>
+<!-- Main Card Container -->
+<div class="relative bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-2xl border border-primary/20 aspect-[4/5] flex flex-col">
+<!-- Hidden State Cover -->
+<div class="absolute inset-0 z-20 flex flex-col items-center justify-center bg-slate-900/90 backdrop-blur-sm transition-opacity duration-700">
+<div class="relative mb-6">
+<div class="absolute -inset-4 bg-primary/40 blur-xl rounded-full animate-pulse"></div>
+<span class="material-symbols-outlined text-7xl text-primary relative">lock_open</span>
+</div>
+<p class="text-white text-lg font-semibold tracking-wide">CHALLENGE #1</p>
+<p class="text-primary text-sm font-medium mt-1">Ready for the reveal?</p>
+</div>
+<!-- Revealed Content (Waitng behind the cover) -->
+<div class="flex-1 flex flex-col h-full">
+<div class="h-2/3 bg-cover bg-center" data-alt="A peaceful sunrise over a misty landscape" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDQ069WHYOaeIwpoioc0FqpoEoTcoJ_6t-bJ2IRiHGp8119CmQLzQpOAUVwYBLOMMcLbwvQs4Ez0mmmkg1x2Brh9Eq-1q1CLxTuymIz0_yUkD_7SHEvvDXpZEJJXnDK2XluFu04gGZajkS62x5y5aufkpM6Krx6bMMfEVZ1KNqgj-5l2fqEGYNcnWyveagCY-TH7uDxMLE1_2oyvbiN6T8839ZMFOV766-VoyZBmcMv7a4GcQZZKQHJ_7rg1QOm4zr8p8btWEC3fA');">
+<div class="w-full h-full bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between">
+<div>
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100">The 5-Minute Morning Reset</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm mt-2">A simple routine to ground your focus and energy before the day begins.</p>
+</div>
+<div class="flex items-center gap-2 mt-4">
+<span class="material-symbols-outlined text-primary text-sm">timer</span>
+<span class="text-xs font-semibold text-slate-600 dark:text-slate-400">5 MINS</span>
+<span class="mx-2 text-slate-300">•</span>
+<span class="material-symbols-outlined text-primary text-sm">energy_savings_leaf</span>
+<span class="text-xs font-semibold text-slate-600 dark:text-slate-400">MINDFULNESS</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="w-full max-w-sm mt-12 mb-8">
+<button class="w-full py-4 px-6 bg-primary text-white font-bold text-lg rounded-xl shadow-[0_8px_30px_rgb(244,140,37,0.3)] hover:translate-y-[-2px] transition-all flex items-center justify-center gap-3">
+<span class="material-symbols-outlined">auto_fix_high</span>
+                    Reveal My First Challenge
+                </button>
+<p class="text-center text-slate-500 dark:text-slate-500 text-xs mt-4">9,420 others started their journey today</p>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<div class="mt-auto border-t border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark px-4 pb-8 pt-2 flex justify-between">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium leading-normal">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">emoji_events</span>
+<p class="text-xs font-medium leading-normal">Challenges</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<p class="text-xs font-medium leading-normal">Stats</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium leading-normal">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

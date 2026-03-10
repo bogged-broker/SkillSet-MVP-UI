@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .spark-glow {
+            box-shadow: 0 0 25px rgba(244, 140, 37, 0.4);
+        }
+        .confetti-pattern {
+            background-image: radial-gradient(#f48c25 1px, transparent 1px), radial-gradient(#f48c25 1px, transparent 1px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            opacity: 0.1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden shadow-2xl">
+<div class="absolute inset-0 confetti-pattern pointer-events-none"></div>
+<div class="flex items-center p-4 pb-2 justify-between z-10">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full bg-slate-200/50 dark:bg-slate-800/50">
+<span class="material-symbols-outlined">close</span>
+</div>
+<div class="bg-primary/10 text-primary px-4 py-1.5 rounded-full border border-primary/20 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm">stars</span>
+<span class="text-xs font-bold uppercase tracking-wider">Premium Recap</span>
+</div>
+<div class="flex w-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-full size-10 bg-slate-200/50 dark:bg-slate-800/50 text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col items-center px-6 pt-10 text-center z-10">
+<div class="mb-4 inline-block px-3 py-1 bg-primary/20 text-primary rounded-lg font-bold text-sm">SPARK 2023</div>
+<h1 class="text-4xl font-extrabold leading-tight tracking-tight text-slate-900 dark:text-slate-100">
+                The Year You <br/>
+<span class="text-primary italic">Transformed</span>
+</h1>
+</div>
+<div class="flex flex-col gap-4 p-6 z-10">
+<div class="relative flex flex-col items-center justify-center gap-2 rounded-3xl p-10 bg-gradient-to-br from-primary/10 to-primary/5 border-2 border-primary/30 spark-glow overflow-hidden">
+<div class="absolute -top-10 -right-10 size-32 bg-primary/20 rounded-full blur-3xl"></div>
+<div class="absolute -bottom-10 -left-10 size-32 bg-primary/30 rounded-full blur-3xl"></div>
+<p class="text-primary text-sm font-bold uppercase tracking-widest">Total Sparks Earned</p>
+<p class="text-slate-900 dark:text-slate-100 tracking-tighter text-6xl font-black">52,480</p>
+<div class="flex items-center gap-1 bg-green-100 dark:bg-green-900/30 px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-green-600 text-sm font-bold">trending_up</span>
+<span class="text-green-600 dark:text-green-400 text-sm font-bold">+124% vs 2022</span>
+</div>
+</div>
+<div class="bg-white dark:bg-slate-800/50 rounded-2xl p-5 border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex items-center justify-between mb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">calendar_today</span>
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Challenge Consistency</p>
+</div>
+<p class="text-primary font-bold">312/365</p>
+</div>
+<div class="h-4 w-full bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-500" style="width: 85%;"></div>
+</div>
+<p class="mt-3 text-slate-500 dark:text-slate-400 text-sm font-medium">You were active 85% of the year! Truly incredible.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col items-center gap-2">
+<div class="size-12 rounded-full bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-blue-600">psychology</span>
+</div>
+<p class="text-xs font-bold text-slate-500 uppercase tracking-widest">Top Area</p>
+<p class="font-bold text-slate-900 dark:text-slate-100">Discipline</p>
+</div>
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col items-center gap-2">
+<div class="size-12 rounded-full bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center">
+<span class="material-symbols-outlined text-purple-600">palette</span>
+</div>
+<p class="text-xs font-bold text-slate-500 uppercase tracking-widest">Top Area</p>
+<p class="font-bold text-slate-900 dark:text-slate-100">Creativity</p>
+</div>
+</div>
+<div class="mt-2">
+<h4 class="text-slate-900 dark:text-slate-100 text-sm font-bold uppercase tracking-widest mb-4 px-1 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">military_tech</span>
+                    Major Milestones
+                </h4>
+<div class="flex gap-4 overflow-x-auto pb-2 scrollbar-hide">
+<div class="min-w-[100px] flex flex-col items-center gap-2">
+<div class="size-16 rounded-2xl bg-gradient-to-tr from-amber-400 to-primary flex items-center justify-center shadow-lg border-2 border-white/50">
+<span class="material-symbols-outlined text-white text-3xl">workspace_premium</span>
+</div>
+<p class="text-[10px] font-bold text-center uppercase text-slate-600 dark:text-slate-400">Elite Rank</p>
+</div>
+<div class="min-w-[100px] flex flex-col items-center gap-2">
+<div class="size-16 rounded-2xl bg-gradient-to-tr from-slate-300 to-slate-500 flex items-center justify-center shadow-lg border-2 border-white/50">
+<span class="material-symbols-outlined text-white text-3xl">bolt</span>
+</div>
+<p class="text-[10px] font-bold text-center uppercase text-slate-600 dark:text-slate-400">100 Day Streak</p>
+</div>
+<div class="min-w-[100px] flex flex-col items-center gap-2">
+<div class="size-16 rounded-2xl bg-gradient-to-tr from-blue-400 to-blue-600 flex items-center justify-center shadow-lg border-2 border-white/50">
+<span class="material-symbols-outlined text-white text-3xl">rocket_launch</span>
+</div>
+<p class="text-[10px] font-bold text-center uppercase text-slate-600 dark:text-slate-400">Early Adopter</p>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-auto p-6 z-10 bg-gradient-to-t from-background-light dark:from-background-dark via-background-light dark:via-background-dark to-transparent">
+<button class="w-full bg-primary text-white font-bold py-4 rounded-xl flex items-center justify-center gap-3 shadow-xl hover:brightness-110 active:scale-[0.98] transition-all">
+<span class="material-symbols-outlined">ios_share</span>
+                Share My Journey
+            </button>
+<p class="text-center text-slate-400 dark:text-slate-500 text-[10px] mt-4 uppercase tracking-[0.2em] font-bold">Made with Spark App</p>
+</div>
+<div class="absolute top-1/2 left-0 w-full h-1/2 bg-gradient-to-b from-transparent to-primary/5 pointer-events-none"></div>
+</div>
+</body></html>

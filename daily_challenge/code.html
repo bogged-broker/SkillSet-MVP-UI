@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Spark - Daily Challenge</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#f48c25",
+                "background-light": "#f8f7f5",
+                "background-dark": "#221910",
+              },
+              fontFamily: {
+                "display": ["Plus Jakarta Sans"]
+              },
+              borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex min-h-screen w-full max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- Header -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-6 pb-2 justify-between sticky top-0 z-10">
+<div class="flex items-center gap-3">
+<div class="size-10 bg-primary rounded-lg flex items-center justify-center text-white">
+<span class="material-symbols-outlined font-bold">bolt</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 text-2xl font-extrabold tracking-tight">Spark</h1>
+</div>
+<div class="flex items-center gap-2 bg-primary/10 px-3 py-1.5 rounded-full border border-primary/20">
+<span class="text-lg">🔥</span>
+<p class="text-primary text-sm font-bold leading-none tracking-tight">12 Day Streak</p>
+</div>
+</header>
+<!-- Stats Section -->
+<div class="px-6 py-4">
+<div class="flex flex-col gap-1 bg-white dark:bg-slate-800/50 p-5 rounded-xl border border-primary/5 shadow-sm">
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium">Lifetime Sparks</p>
+<div class="flex items-center gap-2">
+<p class="text-slate-900 dark:text-slate-100 text-3xl font-bold">1,250</p>
+<span class="material-symbols-outlined text-primary text-xl">auto_awesome</span>
+</div>
+</div>
+</div>
+<!-- Main Challenge Card -->
+<main class="flex-1 px-6 py-2 overflow-y-auto">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-lg bg-white dark:bg-slate-800 overflow-hidden border border-slate-100 dark:border-slate-700">
+<!-- Challenge Image -->
+<div class="w-full h-64 bg-center bg-no-repeat bg-cover relative" data-alt="A fresh morning scene with splashing water and sunlight" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAjljrHTgxJI7c4ddSUfIZD1YSHIPsBCeTUZtxzpkhgrL-abk-UFKat29unRellSdOLXHBh-Io2WesZCuYb8hJOGgfV8Q0goTTQq40qBlWOM_T4q_lrVSqmSOIHeNg8el8IcSgdsFQEGVcHgo5xpZKSFB4Llj1XUIFXA8DeHx9OhEWrCLoEZPIiftezQLrgnNIe1XitDOHfc9GahEZXFH14RxRy8haR_CPY-rFqwUfJDjNReAhvb8TURLygKlJ936nWqKOXahdA-A");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex gap-2">
+<span class="bg-primary px-3 py-1 rounded-full text-xs font-bold text-white uppercase tracking-widest">Daily Focus</span>
+</div>
+</div>
+<div class="flex flex-col gap-4 p-6">
+<div>
+<h2 class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight tracking-tight">Take a 3-minute cold shower</h2>
+<p class="text-slate-600 dark:text-slate-400 mt-2 text-base leading-relaxed">
+                            Boost your dopamine, sharpen your focus, and build mental resilience with a quick morning refresh. It’s only 180 seconds.
+                        </p>
+</div>
+<div class="flex flex-col gap-4 pt-2">
+<!-- Primary Action -->
+<button class="w-full flex cursor-pointer items-center justify-center rounded-xl h-14 px-6 bg-primary text-white text-lg font-bold shadow-lg shadow-primary/30 transition-all hover:scale-[1.02] active:scale-[0.98]">
+                            Accept Challenge
+                        </button>
+<!-- Secondary Action (Hidden/Disabled State Example) -->
+<div class="flex items-center justify-center gap-2 text-slate-400 text-sm font-medium">
+<span class="material-symbols-outlined text-sm">info</span>
+                            Already finished? Mark as Done
+                        </div>
+</div>
+</div>
+</div>
+<!-- Timer/Progress Section -->
+<div class="flex flex-col gap-4 p-6 mt-4 bg-primary/5 rounded-xl border border-primary/10">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">schedule</span>
+<p class="text-slate-700 dark:text-slate-300 text-sm font-bold">Time remaining</p>
+</div>
+<p class="text-primary text-sm font-bold">14h 22m left</p>
+</div>
+<div class="h-3 w-full rounded-full bg-primary/20 overflow-hidden">
+<div class="h-full bg-primary rounded-full transition-all duration-1000" style="width: 65%;"></div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs text-center italic">"Discipline is choosing between what you want now and what you want most."</p>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="sticky bottom-0 w-full border-t border-slate-200 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md px-6 pb-6 pt-3 flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="text-primary bg-primary/10 p-2 rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined fill-1">bolt</span>
+</div>
+<p class="text-primary text-xs font-bold leading-normal">Challenge</p>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="text-slate-400 group-hover:text-primary transition-colors p-2 flex items-center justify-center">
+<span class="material-symbols-outlined">book_4</span>
+</div>
+<p class="text-slate-400 group-hover:text-primary text-xs font-medium leading-normal">Journal</p>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="text-slate-400 group-hover:text-primary transition-colors p-2 flex items-center justify-center">
+<span class="material-symbols-outlined">explore</span>
+</div>
+<p class="text-slate-400 group-hover:text-primary text-xs font-medium leading-normal">Explore</p>
+</a>
+<a class="flex flex-col items-center gap-1 group" href="#">
+<div class="text-slate-400 group-hover:text-primary transition-colors p-2 flex items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-slate-400 group-hover:text-primary text-xs font-medium leading-normal">Profile</p>
+</a>
+</nav>
+</div>
+</body></html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Monthly Summary - Spark</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header Navigation -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 sticky top-0 z-10 border-b border-primary/10">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-lg font-bold leading-tight flex-1 text-center">Monthly Summary</h2>
+<div class="flex size-10 items-center justify-end">
+<button class="text-slate-900 dark:text-slate-100 p-2">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 pb-24">
+<!-- Hero Section: Celebratory -->
+<section class="flex flex-col items-center px-6 pt-8 pb-6 text-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 text-primary text-xs font-bold uppercase tracking-wider mb-2">
+<span class="material-symbols-outlined text-sm">auto_awesome</span> Achievement Unlocked
+                </div>
+<h1 class="text-4xl font-extrabold tracking-tight mb-1">Monthly Mastery</h1>
+<p class="text-slate-500 dark:text-slate-400 font-medium">October 2023 Recap</p>
+<!-- Central Visual: Progress Ring -->
+<div class="relative mt-10 mb-8 flex items-center justify-center">
+<!-- Outer Glow -->
+<div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full scale-75"></div>
+<div class="relative w-48 h-48 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90">
+<circle class="text-primary/10" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-width="12"></circle>
+<circle class="text-primary" cx="96" cy="96" fill="transparent" r="88" stroke="currentColor" stroke-dasharray="552.92" stroke-dashoffset="82.93" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-1" style="font-variation-settings: 'FILL' 1">emoji_events</span>
+<span class="text-3xl font-black">85%</span>
+<span class="text-[10px] font-bold uppercase text-slate-400">Mastery Score</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Stats Cards -->
+<section class="px-4 grid grid-cols-3 gap-3 mb-8">
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">bolt</span>
+<span class="text-lg font-bold">5,200</span>
+<span class="text-[10px] text-slate-500 uppercase font-semibold">Sparks</span>
+</div>
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">task_alt</span>
+<span class="text-lg font-bold">28/31</span>
+<span class="text-[10px] text-slate-500 uppercase font-semibold">Days</span>
+</div>
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-xl shadow-sm border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary mb-2">local_fire_department</span>
+<span class="text-lg font-bold">15</span>
+<span class="text-[10px] text-slate-500 uppercase font-semibold">Streak</span>
+</div>
+</section>
+<!-- Heatmap / Calendar View -->
+<section class="px-4 mb-8">
+<div class="bg-white dark:bg-slate-800/50 p-5 rounded-xl border border-slate-100 dark:border-slate-700">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-bold text-lg">Activity Calendar</h3>
+<div class="flex gap-1">
+<div class="size-2 rounded-sm bg-primary/10"></div>
+<div class="size-2 rounded-sm bg-primary/40"></div>
+<div class="size-2 rounded-sm bg-primary/70"></div>
+<div class="size-2 rounded-sm bg-primary"></div>
+</div>
+</div>
+<div class="grid grid-cols-7 gap-2">
+<!-- Simplified Calendar Representation -->
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/70"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/10"></div>
+<div class="h-8 rounded-md bg-primary/40"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/70"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/10"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/70"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/40"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/70"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/10"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/70"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/40"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary"></div>
+<div class="h-8 rounded-md bg-primary/70"></div>
+<div class="h-8 rounded-md bg-slate-200 dark:bg-slate-700 opacity-20"></div>
+</div>
+</div>
+</section>
+<!-- Category Insights -->
+<section class="px-4 mb-10">
+<h3 class="font-bold text-lg mb-4">Category Insights</h3>
+<div class="bg-white dark:bg-slate-800/50 p-5 rounded-xl border border-slate-100 dark:border-slate-700 space-y-5">
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-semibold">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-blue-500">fitness_center</span> Health</span>
+<span>92%</span>
+</div>
+<div class="h-2 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 92%"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-semibold">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-purple-500">psychology</span> Discipline</span>
+<span>78%</span>
+</div>
+<div class="h-2 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 78%"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-semibold">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-green-500">groups</span> Social</span>
+<span>64%</span>
+</div>
+<div class="h-2 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 64%"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-sm font-semibold">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm text-orange-500">menu_book</span> Learning</span>
+<span>85%</span>
+</div>
+<div class="h-2 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary" style="width: 85%"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Unlock Button -->
+<div class="px-4">
+<button class="w-full bg-primary text-white py-4 rounded-xl font-bold text-lg shadow-lg shadow-primary/20 flex items-center justify-center gap-2 hover:brightness-110 transition-all">
+                    Unlock November Challenges
+                    <span class="material-symbols-outlined">lock_open</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 border-t border-slate-200 dark:border-slate-800 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md px-4 pb-6 pt-2 z-20">
+<div class="flex gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">trophy</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Challenges</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">analytics</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Insights</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Profile</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

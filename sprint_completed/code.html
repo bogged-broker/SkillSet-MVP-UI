@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Program Complete - Sprint Finisher</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2 justify-between">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined">close</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Program Complete</h2>
+</div>
+<!-- Badge Section -->
+<div class="@container px-4">
+<div class="py-6 flex flex-col items-center">
+<div class="relative w-64 h-64 flex items-center justify-center">
+<!-- Decorative Ring -->
+<div class="absolute inset-0 rounded-full border-4 border-dashed border-primary/30 animate-[spin_10s_linear_infinite]"></div>
+<!-- Main Badge Image -->
+<div class="w-56 h-56 rounded-full bg-primary/10 flex items-center justify-center p-4 overflow-hidden border-2 border-primary">
+<img class="w-full h-full object-cover rounded-full" data-alt="Golden circular badge with abstract light patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-PCAXxUgD1vmkRAw_Bi6ZT7wiDEr4hXy3X8qeTW9pY3W1mKmpbJVCwIYZJaUGe_LRvXbm5ZIkBpnREJuSfwJgImgTSVc7vbeQlFDU5NmjRTrGXxiIOsDXGVv9_BfqvIhLDO-eyoKZKIlJDX6YZQhdG4WMkwRHntwitc7_DTzUfyULFtrjESgBaSekIIPm3DpdEVI5YDIrrJytQW-Up6Qasbz8sZOVinDcPfqxCTcKg8gVRUqPrqJxPyAklqPvU2e-3qHR8bx0UQ"/>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="material-symbols-outlined text-primary text-6xl mb-2">workspace_premium</span>
+<span class="text-primary font-bold text-xs tracking-widest uppercase">Finisher</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Celebration Text -->
+<div class="px-4 text-center">
+<h4 class="text-primary text-sm font-bold leading-normal tracking-[0.15em] py-2 uppercase">7 Days of Growth</h4>
+<h1 class="text-slate-900 dark:text-slate-100 tracking-tight text-3xl font-extrabold leading-tight pb-3">You're a Sprint Finisher!</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed px-4">
+            Congratulations on completing the 7-day Deep Dive Program. You've shown incredible dedication to your growth and unlocked a new level of focus.
+        </p>
+</div>
+<!-- Stats/Growth Summary -->
+<div class="mt-8 px-4 grid grid-cols-3 gap-4">
+<div class="bg-primary/5 dark:bg-primary/10 p-4 rounded-xl border border-primary/20 text-center">
+<span class="material-symbols-outlined text-primary mb-1">schedule</span>
+<div class="text-xl font-bold text-slate-900 dark:text-slate-100">168h</div>
+<div class="text-[10px] uppercase tracking-wider font-semibold text-slate-500">Committed</div>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 p-4 rounded-xl border border-primary/20 text-center">
+<span class="material-symbols-outlined text-primary mb-1">bolt</span>
+<div class="text-xl font-bold text-slate-900 dark:text-slate-100">7/7</div>
+<div class="text-[10px] uppercase tracking-wider font-semibold text-slate-500">Streak</div>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 p-4 rounded-xl border border-primary/20 text-center">
+<span class="material-symbols-outlined text-primary mb-1">trending_up</span>
+<div class="text-xl font-bold text-slate-900 dark:text-slate-100">+24%</div>
+<div class="text-[10px] uppercase tracking-wider font-semibold text-slate-500">Growth</div>
+</div>
+</div>
+<!-- Share Section -->
+<div class="mt-auto px-4 pb-12 pt-8">
+<div class="flex flex-col gap-3">
+<button class="flex items-center justify-center gap-2 w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 px-6 rounded-xl transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">ios_share</span>
+                Share My Transformation
+            </button>
+<button class="w-full bg-transparent border border-primary/30 hover:bg-primary/5 text-slate-700 dark:text-slate-300 font-semibold py-4 px-6 rounded-xl transition-all">
+                Download Achievement Card
+            </button>
+</div>
+<p class="text-center mt-6 text-slate-400 dark:text-slate-500 text-xs">
+            Share your progress to inspire others in the community.
+        </p>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Top Navigation -->
+<div class="flex items-center p-4 pb-2 justify-between">
+<button class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-center hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">close</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Spark</h2>
+</div>
+<main class="flex-1 flex flex-col items-center justify-center px-4 max-w-md mx-auto w-full">
+<!-- Hero Illustration/Image Section -->
+<div class="@container w-full">
+<div class="relative w-full aspect-square flex flex-col justify-center items-center overflow-hidden rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 mb-8">
+<!-- Decorative Spark Background -->
+<div class="absolute inset-0 flex items-center justify-center opacity-20">
+<span class="material-symbols-outlined text-[200px] text-primary">auto_awesome</span>
+</div>
+<!-- Central Icon -->
+<div class="relative z-10 bg-primary p-8 rounded-full shadow-lg shadow-primary/40">
+<span class="material-symbols-outlined text-7xl text-white fill-1" style="font-variation-settings: 'FILL' 1">local_fire_department</span>
+</div>
+<!-- Confetti/Sparks accents -->
+<span class="absolute top-10 left-10 material-symbols-outlined text-primary text-3xl opacity-60">colors_spark</span>
+<span class="absolute bottom-12 right-10 material-symbols-outlined text-primary text-4xl opacity-60">flare</span>
+<span class="absolute top-20 right-16 material-symbols-outlined text-primary text-2xl opacity-60">celebration</span>
+<!-- Background Image Placeholder as per component requirements -->
+<div class="absolute inset-0 bg-cover bg-center mix-blend-overlay opacity-30" data-alt="Abstract colorful confetti explosion against light background" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBS7g1ZJiHpQ6iehCWDHcOtc_QMP4awFVyBRGvbGjuS0LehR5KU5FG124nJ2-wOaYMtkHwUNIrtDv7ihuQkbzVjMAzTT7PCZyTuuXYA7hkhnXvLyMFdCNGTVOWPswY_QMGC3lJQ8ZOVhjOhVIhkB1OEyDgPF_tJSp-EF2hnWgFoH1sgtT3jsi955UoN_pFcpVgXcFrrV_vpxkIxB9aawkC6_UhDbTrgq83-eLNLWzPkRyUUnWPonJzcJUWPSkbx-PJ9G1VPFpiNYg");'>
+</div>
+</div>
+</div>
+<!-- Success Message -->
+<div class="text-center w-full">
+<h1 class="text-slate-900 dark:text-slate-100 tracking-tight text-4xl font-extrabold leading-tight pb-2">Streak Restored!</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed px-6 pb-8">
+                You're back in the game! Consistency is a journey, not a perfect line.
+            </p>
+</div>
+<!-- Streak Card -->
+<div class="w-full mb-8">
+<div class="flex flex-col gap-2 rounded-xl p-8 bg-primary/10 border border-primary/20 relative overflow-hidden group">
+<!-- Highlight Glow -->
+<div class="absolute -right-10 -top-10 size-32 bg-primary/20 blur-3xl rounded-full"></div>
+<div class="flex items-center justify-between relative z-10">
+<div>
+<p class="text-slate-700 dark:text-slate-300 text-sm font-semibold uppercase tracking-wider mb-1">Current Streak</p>
+<p class="text-slate-900 dark:text-slate-100 tracking-tight text-5xl font-bold leading-tight">13 Days</p>
+</div>
+<div class="bg-primary/20 p-4 rounded-xl border border-primary/30 flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-3xl">trending_up</span>
+<p class="text-primary text-sm font-bold mt-1">+1</p>
+</div>
+</div>
+<!-- Milestone Progress -->
+<div class="mt-6">
+<div class="flex justify-between text-xs font-bold text-slate-500 mb-2">
+<span>Progress to 14 days</span>
+<span>Next Milestone: 20 Days</span>
+</div>
+<div class="h-2 w-full bg-slate-200 dark:bg-slate-700 rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[65%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Buttons -->
+<div class="w-full flex flex-col gap-3 mt-auto pb-10">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+                Keep Going
+                <span class="material-symbols-outlined text-xl">arrow_forward</span>
+</button>
+<button class="w-full bg-transparent hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-400 font-semibold py-4 rounded-xl transition-all">
+                Share Achievement
+            </button>
+</div>
+</main>
+<!-- Background Decoration Elements -->
+<div class="fixed top-20 -left-10 size-40 bg-primary/5 blur-3xl rounded-full pointer-events-none"></div>
+<div class="fixed bottom-20 -right-10 size-60 bg-primary/5 blur-3xl rounded-full pointer-events-none"></div>
+</div>
+</body></html>

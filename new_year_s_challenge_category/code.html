@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>New Year, New Spark - Challenges</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .firework-gradient {
+            background: linear-gradient(135deg, #f48c25 0%, #fbbf24 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header Nav -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 justify-between sticky top-0 z-20 border-b border-primary/10">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-primary/10 cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Seasonal Event</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-primary/10">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+<!-- Festive Hero Section -->
+<div class="@container">
+<div class="px-4 py-4">
+<div class="relative flex flex-col justify-end overflow-hidden rounded-xl min-h-[240px] shadow-lg shadow-primary/20" data-alt="Festive golden fireworks exploding over a dark night sky" style="background-image: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.8) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuBtlt-MTcTAt9_poTvCvcrPohgEK9RKW5hCAc4aMK-tw5zbTdhz7UyB1mJe_okab675nW1UWZMD2cRaeFymmRTii1mZKQQbDjVv4sxAPOnVX9LRTDkMyVsck0eQtCihjRKNRqVFy3EqmSgE7JnIy0AUjoO9terBWoAdk7b06a55i9dOM8tAPuJonVMEvn2s2-p27sxknL2X7_ywrd1piTn3LUdLJSzP8qtfi8G8Po2K32SFxNKCTtt-sUvj4kBhimLFD5M5TtPXZA'); background-size: cover; background-position: center;">
+<div class="absolute top-4 right-4 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
+                        Limited Time
+                    </div>
+<div class="flex flex-col p-6">
+<p class="text-white text-3xl font-extrabold leading-tight">New Year,<br/>New Spark</p>
+<div class="flex items-center gap-2 mt-2">
+<span class="material-symbols-outlined text-primary text-sm">auto_awesome</span>
+<p class="text-primary-light text-slate-200 text-sm font-medium">Reset your momentum for 2024</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Description & Progress Bar -->
+<div class="px-4 pb-6">
+<h3 class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight tracking-tight pt-2">Start with Intentionality</h3>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-relaxed mt-2">
+                Embrace the fresh start of the year. Focus on small, meaningful actions to build a more intentional and sparked life. Complete the collection to earn the 'New Dawn' badge.
+            </p>
+<!-- Progress Card -->
+<div class="mt-6 bg-white dark:bg-primary/5 rounded-xl p-4 border border-primary/10">
+<div class="flex justify-between items-center mb-3">
+<span class="text-sm font-bold text-slate-900 dark:text-slate-100 uppercase tracking-tight">New Year's Collection</span>
+<span class="text-xs font-bold text-primary bg-primary/10 px-2 py-1 rounded">2 / 4 Completed</span>
+</div>
+<div class="w-full bg-slate-200 dark:bg-slate-700 h-2.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 50%"></div>
+</div>
+</div>
+</div>
+<!-- Challenge Cards Grid -->
+<div class="px-4 flex flex-col gap-4 pb-24">
+<!-- Challenge 1 -->
+<div class="flex items-center bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-slate-100 dark:border-slate-700/50 shadow-sm">
+<div class="size-14 rounded-lg bg-orange-100 dark:bg-orange-900/30 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-3xl">edit_note</span>
+</div>
+<div class="ml-4 flex-1">
+<div class="flex justify-between items-start">
+<p class="text-xs font-bold text-primary uppercase">Mindset</p>
+<span class="text-xs font-bold text-emerald-600 bg-emerald-50 dark:bg-emerald-900/20 px-2 py-0.5 rounded">New</span>
+</div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-base mt-0.5">Write 3 Intentions</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">+50 Sparks reward</p>
+</div>
+<button class="ml-4 bg-primary text-white font-bold px-4 py-2 rounded-lg text-sm transition-transform active:scale-95">Accept</button>
+</div>
+<!-- Challenge 2 -->
+<div class="flex items-center bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-slate-100 dark:border-slate-700/50 shadow-sm">
+<div class="size-14 rounded-lg bg-blue-100 dark:bg-blue-900/30 flex items-center justify-center text-blue-500 shrink-0">
+<span class="material-symbols-outlined text-3xl">wb_sunny</span>
+</div>
+<div class="ml-4 flex-1">
+<div class="flex justify-between items-start">
+<p class="text-xs font-bold text-blue-500 uppercase">Body</p>
+<span class="material-symbols-outlined text-emerald-500 text-sm">check_circle</span>
+</div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-base mt-0.5">Morning Sunrise Walk</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">+50 Sparks reward</p>
+</div>
+<button class="ml-4 bg-slate-100 dark:bg-slate-700 text-slate-400 dark:text-slate-500 font-bold px-4 py-2 rounded-lg text-sm cursor-not-allowed">Done</button>
+</div>
+<!-- Challenge 3 -->
+<div class="flex items-center bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-slate-100 dark:border-slate-700/50 shadow-sm">
+<div class="size-14 rounded-lg bg-purple-100 dark:bg-purple-900/30 flex items-center justify-center text-purple-500 shrink-0">
+<span class="material-symbols-outlined text-3xl">mop</span>
+</div>
+<div class="ml-4 flex-1">
+<div class="flex justify-between items-start">
+<p class="text-xs font-bold text-purple-500 uppercase">Discipline</p>
+</div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-base mt-0.5">Declutter One Space</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">+50 Sparks reward</p>
+</div>
+<button class="ml-4 bg-primary text-white font-bold px-4 py-2 rounded-lg text-sm transition-transform active:scale-95">Accept</button>
+</div>
+<!-- Challenge 4 -->
+<div class="flex items-center bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-slate-100 dark:border-slate-700/50 shadow-sm">
+<div class="size-14 rounded-lg bg-pink-100 dark:bg-pink-900/30 flex items-center justify-center text-pink-500 shrink-0">
+<span class="material-symbols-outlined text-3xl">group</span>
+</div>
+<div class="ml-4 flex-1">
+<div class="flex justify-between items-start">
+<p class="text-xs font-bold text-pink-500 uppercase">Social</p>
+</div>
+<h4 class="text-slate-900 dark:text-slate-100 font-bold text-base mt-0.5">Reach Out to an Old Friend</h4>
+<p class="text-slate-500 dark:text-slate-400 text-xs mt-1">+50 Sparks reward</p>
+</div>
+<button class="ml-4 bg-primary text-white font-bold px-4 py-2 rounded-lg text-sm transition-transform active:scale-95">Accept</button>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-30 border-t border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md px-4 pb-4 pt-2">
+<div class="flex gap-2 max-w-md mx-auto">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">target</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Goals</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">leaderboard</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Stats</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Profile</p>
+</a>
+</div>
+</div>
+</div>
+</body></html>

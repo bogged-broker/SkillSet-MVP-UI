@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>My Growth - Spark App</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen pb-24">
+<!-- Header Navigation -->
+<div class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center p-4 justify-between max-w-md mx-auto">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">My Growth</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 cursor-pointer items-center justify-center rounded-full hover:bg-primary/10 transition-colors text-slate-900 dark:text-slate-100">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-md mx-auto px-4 py-4 space-y-6">
+<!-- Time Period Selector -->
+<div class="flex bg-primary/5 dark:bg-primary/10 rounded-xl p-1">
+<label class="flex cursor-pointer h-10 grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-primary has-[:checked]:shadow-sm text-slate-600 dark:text-slate-400 has-[:checked]:text-primary dark:has-[:checked]:text-white text-sm font-semibold transition-all">
+<span>Week</span>
+<input class="hidden" name="period" type="radio" value="Week"/>
+</label>
+<label class="flex cursor-pointer h-10 grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-primary has-[:checked]:shadow-sm text-slate-600 dark:text-slate-400 has-[:checked]:text-primary dark:has-[:checked]:text-white text-sm font-semibold transition-all">
+<span>Month</span>
+<input checked="" class="hidden" name="period" type="radio" value="Month"/>
+</label>
+<label class="flex cursor-pointer h-10 grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-primary has-[:checked]:shadow-sm text-slate-600 dark:text-slate-400 has-[:checked]:text-primary dark:has-[:checked]:text-white text-sm font-semibold transition-all">
+<span>Year</span>
+<input class="hidden" name="period" type="radio" value="Year"/>
+</label>
+<label class="flex cursor-pointer h-10 grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-white dark:has-[:checked]:bg-primary has-[:checked]:shadow-sm text-slate-600 dark:text-slate-400 has-[:checked]:text-primary dark:has-[:checked]:text-white text-sm font-semibold transition-all">
+<span>All-Time</span>
+<input class="hidden" name="period" type="radio" value="All-Time"/>
+</label>
+</div>
+<!-- Trend Analysis Summary -->
+<div class="bg-white dark:bg-primary/5 rounded-2xl p-5 shadow-sm border border-primary/10">
+<div class="flex justify-between items-start mb-4">
+<div>
+<p class="text-xs font-bold uppercase tracking-widest text-primary mb-1">Total Sparks</p>
+<h3 class="text-3xl font-extrabold text-slate-900 dark:text-slate-100">12,450</h3>
+</div>
+<div class="flex items-center gap-1 bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 px-2 py-1 rounded-full text-xs font-bold">
+<span class="material-symbols-outlined text-sm">trending_up</span>
+<span>12%</span>
+</div>
+</div>
+<!-- Simple Line Chart Visualization using Divs -->
+<div class="h-32 w-full flex items-end gap-2 px-1">
+<div class="w-full bg-primary/10 rounded-t-md h-[40%]"></div>
+<div class="w-full bg-primary/10 rounded-t-md h-[55%]"></div>
+<div class="w-full bg-primary/20 rounded-t-md h-[45%]"></div>
+<div class="w-full bg-primary/30 rounded-t-md h-[70%]"></div>
+<div class="w-full bg-primary/40 rounded-t-md h-[60%]"></div>
+<div class="w-full bg-primary/60 rounded-t-md h-[85%]"></div>
+<div class="w-full bg-primary rounded-t-md h-[100%]"></div>
+</div>
+<div class="flex justify-between mt-2 text-[10px] font-bold text-slate-400 uppercase tracking-tighter">
+<span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+</div>
+</div>
+<!-- Activity Heatmap -->
+<div class="bg-white dark:bg-primary/5 rounded-2xl p-5 shadow-sm border border-primary/10">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-base font-bold text-slate-900 dark:text-slate-100">Activity Heatmap</h3>
+<div class="flex items-center gap-2">
+<button class="size-8 flex items-center justify-center rounded-full hover:bg-primary/10 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg">chevron_left</span>
+</button>
+<span class="text-sm font-bold text-slate-900 dark:text-slate-100">Oct 2023</span>
+<button class="size-8 flex items-center justify-center rounded-full hover:bg-primary/10 text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined text-lg">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-7 gap-2">
+<!-- Day Labels -->
+<div class="text-center text-[10px] font-bold text-slate-400">S</div>
+<div class="text-center text-[10px] font-bold text-slate-400">M</div>
+<div class="text-center text-[10px] font-bold text-slate-400">T</div>
+<div class="text-center text-[10px] font-bold text-slate-400">W</div>
+<div class="text-center text-[10px] font-bold text-slate-400">T</div>
+<div class="text-center text-[10px] font-bold text-slate-400">F</div>
+<div class="text-center text-[10px] font-bold text-slate-400">S</div>
+<!-- Calendar Grid (Dummy data for visualization) -->
+<!-- Week 1 -->
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-400"></div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-400"></div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-400"></div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-900 dark:text-slate-100 rounded-lg bg-primary/10">1</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-white rounded-lg bg-primary">2</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-900 dark:text-slate-100 rounded-lg bg-primary/30">3</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-white rounded-lg bg-primary">4</div>
+<!-- Week 2 -->
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-900 dark:text-slate-100 rounded-lg bg-primary/10">5</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-white rounded-lg bg-primary">6</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-white rounded-lg bg-primary">7</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-900 dark:text-slate-100 rounded-lg bg-primary/20">8</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-white rounded-lg bg-primary">9</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-900 dark:text-slate-100 rounded-lg bg-primary/10">10</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-white rounded-lg bg-primary">11</div>
+<!-- Week 3 -->
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-white rounded-lg bg-primary shadow-sm shadow-primary/40 border-2 border-primary/20 scale-110">12</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-900 dark:text-slate-100 rounded-lg bg-primary/10">13</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-900 dark:text-slate-100 rounded-lg bg-primary/20">14</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-white rounded-lg bg-primary">15</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-900 dark:text-slate-100 rounded-lg bg-primary/10">16</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-slate-900 dark:text-slate-100 rounded-lg bg-primary/10">17</div>
+<div class="aspect-square flex items-center justify-center text-xs font-bold text-white rounded-lg bg-primary">18</div>
+</div>
+</div>
+<!-- Stats Grid: Average Completion & Peak Category -->
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-white dark:bg-primary/5 rounded-2xl p-4 shadow-sm border border-primary/10">
+<span class="material-symbols-outlined text-primary mb-2">schedule</span>
+<p class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Avg. Completion</p>
+<h4 class="text-xl font-bold text-slate-900 dark:text-slate-100">08:45 AM</h4>
+<p class="text-[10px] text-slate-500 mt-1">Consistency is key!</p>
+</div>
+<div class="bg-white dark:bg-primary/5 rounded-2xl p-4 shadow-sm border border-primary/10">
+<span class="material-symbols-outlined text-primary mb-2">military_tech</span>
+<p class="text-[10px] font-bold uppercase tracking-wider text-slate-400">Top Growth Area</p>
+<h4 class="text-xl font-bold text-slate-900 dark:text-slate-100">Discipline</h4>
+<p class="text-[10px] text-slate-500 mt-1">+24% this month</p>
+</div>
+</div>
+<!-- Category Breakdown -->
+<div class="bg-white dark:bg-primary/5 rounded-2xl p-5 shadow-sm border border-primary/10">
+<h3 class="text-base font-bold text-slate-900 dark:text-slate-100 mb-6">Category Breakdown</h3>
+<div class="space-y-4">
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold">
+<span class="text-slate-700 dark:text-slate-300">Discipline</span>
+<span class="text-primary">85%</span>
+</div>
+<div class="h-2 w-full bg-primary/10 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[85%]"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold">
+<span class="text-slate-700 dark:text-slate-300">Social Courage</span>
+<span class="text-primary">62%</span>
+</div>
+<div class="h-2 w-full bg-primary/10 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[62%]"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold">
+<span class="text-slate-700 dark:text-slate-300">Creativity</span>
+<span class="text-primary">45%</span>
+</div>
+<div class="h-2 w-full bg-primary/10 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[45%]"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold">
+<span class="text-slate-700 dark:text-slate-300">Mindset</span>
+<span class="text-primary">78%</span>
+</div>
+<div class="h-2 w-full bg-primary/10 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[78%]"></div>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold">
+<span class="text-slate-700 dark:text-slate-300">Health</span>
+<span class="text-primary">92%</span>
+</div>
+<div class="h-2 w-full bg-primary/10 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[92%]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Milestone Progress -->
+<div class="space-y-4">
+<h3 class="text-base font-bold text-slate-900 dark:text-slate-100">Milestones</h3>
+<div class="bg-white dark:bg-primary/5 rounded-2xl p-4 shadow-sm border border-primary/10 flex gap-4 items-center">
+<div class="size-14 rounded-xl bg-orange-100 dark:bg-primary/20 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-3xl text-primary">local_fire_department</span>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold text-slate-900 dark:text-slate-100">30-Day Streak</h4>
+<p class="text-xs text-slate-500 mb-2">22 / 30 days completed</p>
+<div class="h-1.5 w-full bg-primary/10 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[73%]"></div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-primary/5 rounded-2xl p-4 shadow-sm border border-primary/10 flex gap-4 items-center opacity-70">
+<div class="size-14 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-3xl text-slate-400">brush</span>
+</div>
+<div class="flex-1">
+<h4 class="text-sm font-bold text-slate-900 dark:text-slate-100">Master of Creativity</h4>
+<p class="text-xs text-slate-500 mb-2">48 / 100 challenges</p>
+<div class="h-1.5 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full w-[48%]"></div>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-400">lock</span>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="fixed bottom-0 left-0 right-0 z-50">
+<div class="max-w-md mx-auto flex gap-2 border-t border-primary/10 bg-background-light dark:bg-background-dark px-4 pb-6 pt-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-xs font-medium">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">analytics</span>
+</div>
+<p class="text-xs font-medium">Stats</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+<p class="text-xs font-medium">Challenges</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<div class="flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">person</span>
+</div>
+<p class="text-xs font-medium">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .achievement-gradient {
+            background: linear-gradient(180deg, rgba(244, 140, 37, 0) 0%, rgba(244, 140, 37, 0.9) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-screen w-full max-w-[430px] mx-auto flex-col bg-background-light dark:bg-background-dark overflow-hidden shadow-2xl">
+<!-- Header / Close Bar -->
+<div class="flex items-center p-4 justify-between z-10">
+<div class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center cursor-pointer">
+<span class="material-symbols-outlined text-2xl">close</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Share to Stories</h2>
+<div class="flex size-10 items-center justify-end">
+<button class="flex items-center justify-center rounded-xl h-10 w-10 bg-primary/10 text-primary">
+<span class="material-symbols-outlined">download</span>
+</button>
+</div>
+</div>
+<!-- Preview Container (The "Story" Canvas) -->
+<div class="flex-1 px-6 pb-6 @container">
+<div class="relative h-full w-full overflow-hidden rounded-xl shadow-xl bg-primary flex flex-col items-center justify-between py-12 px-8">
+<!-- Background Decoration -->
+<div class="absolute inset-0 opacity-20 pointer-events-none">
+<div class="absolute top-[-10%] left-[-10%] w-64 h-64 rounded-full bg-white blur-3xl"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-64 h-64 rounded-full bg-background-dark blur-3xl"></div>
+</div>
+<!-- Top: Brand / Logo -->
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="bg-white p-2 rounded-lg shadow-sm">
+<span class="material-symbols-outlined text-primary text-3xl font-bold">bolt</span>
+</div>
+<span class="text-white text-xl font-extrabold tracking-widest uppercase">Spark</span>
+</div>
+<!-- Middle: Achievement Badge & User -->
+<div class="relative z-10 flex flex-col items-center w-full gap-8">
+<!-- Badge -->
+<div class="relative">
+<div class="absolute inset-0 bg-white/20 blur-2xl rounded-full scale-125"></div>
+<div class="relative w-48 h-48 rounded-full bg-white flex items-center justify-center shadow-2xl border-4 border-white/50">
+<div class="flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-7xl">workspace_premium</span>
+<span class="text-primary font-black text-2xl mt-1">100</span>
+<span class="text-primary/70 font-bold text-xs uppercase tracking-tighter">Day Streak</span>
+</div>
+</div>
+</div>
+<!-- User Info -->
+<div class="flex flex-col items-center text-center">
+<div class="w-16 h-16 rounded-full border-4 border-white shadow-lg overflow-hidden mb-3 bg-white">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Close up of a smiling young man profile photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALTGrYqgcyHH_MHr58s_MVLu5mVG47Qaf3qSNu88w2lpkVMX_EzvsH8ZhIdlwwZ_zg04-JDmyJ07sUbhC3K9ClK9eTkrwVuxGNrIU8w9g2p_adPEI-x-h-_DQKh-XNzKVwQFcnMAp56wnMBe9mTp-rCk-HwrS_lLqvZRbc9SoirTYHugzYAm5BeRwo4EOtRpVqCz8AdtCAHfXDZxgN_dw7JOy8YUPdbQj1ZfrzTtnvW4l7AqUArvIoijEWyhh279JbYFACxDdV5A"/>
+</div>
+<p class="text-white text-2xl font-bold">@alex_ignites</p>
+<p class="text-white/80 text-lg font-medium">Just unlocked a major milestone!</p>
+</div>
+</div>
+<!-- Bottom: Call to Action -->
+<div class="relative z-10 w-full flex flex-col items-center gap-4">
+<div class="bg-white/10 backdrop-blur-md px-6 py-3 rounded-full border border-white/20">
+<p class="text-white font-semibold text-center">Consistency is the new superpower.</p>
+</div>
+<div class="bg-white text-primary w-full py-4 rounded-xl font-extrabold text-center text-lg shadow-lg active:scale-95 transition-transform">
+                        Join me on Spark
+                    </div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation Mockup -->
+<div class="flex gap-2 border-t border-slate-200 dark:border-slate-800 bg-background-light dark:bg-background-dark px-4 pb-8 pt-4">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">search</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">share</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">notifications</span>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+</a>
+</div>
+</div>
+</body></html>

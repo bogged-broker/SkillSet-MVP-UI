@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f48c25",
+              "background-light": "#f8f7f5",
+              "background-dark": "#221910",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="flex items-center bg-background-light dark:bg-background-dark p-4 sticky top-0 z-10 justify-between border-b border-primary/10">
+<div class="flex size-10 shrink-0 items-center justify-center bg-primary/10 rounded-full">
+<span class="material-symbols-outlined text-primary">bolt</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 ml-3">Spark</h2>
+<div class="flex items-center gap-2">
+<button class="flex size-10 items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-700 dark:text-slate-300">notifications</span>
+</button>
+<div class="size-8 rounded-full bg-primary/20 flex items-center justify-center overflow-hidden border border-primary/30">
+<div class="w-full h-full bg-cover bg-center" data-alt="User profile avatar smiling young man" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCpJvEoWDngpGa_HLRT9RFAyEp0HwKxXG_xOjF77-ZSPPxbtXFpgskAN8AwkPS4_-IrKgLPqSw3ZPxSWOtgADR1tk6zts_1l_eRm54Mz3-28a8xeHdtWVZlo6Yqmlxe5xzwc7rNI40dH-9mCOGnQD5qpak5iqhYP0yJlaxVaTEjX_td47GXF034FWC16TDtOK4NTJnt4SSgJEy_R8CepMeHYEhNKwx_LlJvIqcLLGKOLddVV_lu3x8Qx9GVyJwfsPj2bC7ypmj9xg')"></div>
+</div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Daily Challenge Card -->
+<div class="p-4 @container">
+<div class="flex flex-col items-stretch justify-start rounded-xl shadow-sm border border-primary/10 bg-white dark:bg-slate-800 overflow-hidden">
+<div class="w-full bg-center bg-no-repeat aspect-[16/7] bg-cover relative" data-alt="Refreshing cold water splashing in a modern shower" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBeiYJX1i49srmSa_J5-vPv5Q6iiiCkwkkoebWrUCrEEdCj9ZbA7dTWjoov1HH2zRJqeku7w6WCMqEZjjNrENvu-tahsb20NJlVAM4jO54Qf_uSc0L4ed3o4LjYlkFlDhXJgj_xv9X7jrKRXEQQhgmQ8Rv4ya5vmo3B4L8VJqiXs_C2D3ADauRZgB3p6UOkjgR-VcN702qSxrZrp8sGR8WGwJP4Ff7kT9Hz2SfcLGjv27IemRyKmfIq_UW5Lx3ZACk-wVPedpEUgQ");'>
+<div class="absolute top-3 left-3 bg-primary text-white text-[10px] font-bold uppercase tracking-wider px-2 py-1 rounded">Featured Today</div>
+</div>
+<div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-3 p-5">
+<div>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight">Daily Challenge</p>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal mt-1">Take a 5-minute cold shower</p>
+</div>
+<div class="flex items-center justify-between mt-2 pt-4 border-t border-slate-100 dark:border-slate-700">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-xl">stars</span>
+<p class="text-primary font-bold text-sm">Earn 50 Sparks</p>
+</div>
+<button class="flex items-center justify-center rounded-lg h-10 px-6 bg-primary text-white text-sm font-bold shadow-lg shadow-primary/20 active:scale-95 transition-all">
+                            Complete Now
+                        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Stats Grid -->
+<div class="flex gap-4 px-4 py-2">
+<div class="flex flex-1 flex-col gap-2 rounded-xl p-5 bg-white dark:bg-slate-800 border border-primary/5 shadow-sm">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary">local_fire_department</span>
+<p class="text-sm font-medium">Daily Streak</p>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight">7 Days</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-green-500 text-xs">trending_up</span>
+<p class="text-green-600 dark:text-green-400 text-xs font-bold leading-normal">+1 Day</p>
+</div>
+</div>
+<div class="flex flex-1 flex-col gap-2 rounded-xl p-5 bg-white dark:bg-slate-800 border border-primary/5 shadow-sm">
+<div class="flex items-center gap-2 text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined text-primary">payments</span>
+<p class="text-sm font-medium">Total Sparks</p>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-2xl font-bold leading-tight">1,250</p>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-green-500 text-xs">add_circle</span>
+<p class="text-green-600 dark:text-green-400 text-xs font-bold leading-normal">+50 This Week</p>
+</div>
+</div>
+</div>
+<!-- Progress Tracker -->
+<div class="flex flex-col gap-3 p-4 mx-4 my-2 bg-white dark:bg-slate-800 rounded-xl border border-primary/5 shadow-sm">
+<div class="flex items-center justify-between">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Weekly Goal Progress</p>
+<p class="text-primary text-sm font-bold bg-primary/10 px-2 py-0.5 rounded-full">7 / 10 days</p>
+</div>
+<div class="w-full h-2.5 rounded-full bg-slate-100 dark:bg-slate-700 overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 70%;"></div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">info</span>
+                3 more days to hit your milestone!
+            </p>
+</div>
+<!-- Quick Access Actions -->
+<div class="p-4 grid grid-cols-3 gap-3">
+<a class="flex flex-col items-center justify-center gap-2 p-4 bg-white dark:bg-slate-800 rounded-xl border border-primary/5 shadow-sm group active:scale-95 transition-all" href="#">
+<div class="size-12 rounded-full bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">edit_note</span>
+</div>
+<span class="text-xs font-bold text-slate-600 dark:text-slate-300">Journal</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-2 p-4 bg-white dark:bg-slate-800 rounded-xl border border-primary/5 shadow-sm group active:scale-95 transition-all" href="#">
+<div class="size-12 rounded-full bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">explore</span>
+</div>
+<span class="text-xs font-bold text-slate-600 dark:text-slate-300">Explore</span>
+</a>
+<a class="flex flex-col items-center justify-center gap-2 p-4 bg-white dark:bg-slate-800 rounded-xl border border-primary/5 shadow-sm group active:scale-95 transition-all" href="#">
+<div class="size-12 rounded-full bg-primary/10 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<span class="text-xs font-bold text-slate-600 dark:text-slate-300">Stats</span>
+</a>
+</div>
+<div class="px-4 py-2">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold mb-3 px-1">Upcoming Rewards</h3>
+<div class="flex gap-4 overflow-x-auto pb-4 no-scrollbar">
+<div class="min-w-[140px] p-4 bg-primary/5 rounded-xl border border-primary/10 flex flex-col items-center gap-2 text-center">
+<span class="material-symbols-outlined text-primary text-3xl">workspace_premium</span>
+<p class="text-xs font-bold text-slate-700 dark:text-slate-200">Consistency King</p>
+<p class="text-[10px] text-slate-500">Day 10</p>
+</div>
+<div class="min-w-[140px] p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col items-center gap-2 text-center opacity-60">
+<span class="material-symbols-outlined text-slate-400 text-3xl">military_tech</span>
+<p class="text-xs font-bold text-slate-700 dark:text-slate-200">Cold Warrior</p>
+<p class="text-[10px] text-slate-500">5/5 Task</p>
+</div>
+<div class="min-w-[140px] p-4 bg-slate-50 dark:bg-slate-800/50 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col items-center gap-2 text-center opacity-60">
+<span class="material-symbols-outlined text-slate-400 text-3xl">emoji_events</span>
+<p class="text-xs font-bold text-slate-700 dark:text-slate-200">Goal Crusher</p>
+<p class="text-[10px] text-slate-500">Day 14</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 border-t border-primary/10 bg-white/90 dark:bg-background-dark/90 backdrop-blur-md px-4 pb-6 pt-3 flex items-center justify-around z-20">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined font-variation-fill">home</span>
+<p class="text-[10px] font-bold tracking-wide uppercase">Home</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">explore</span>
+<p class="text-[10px] font-bold tracking-wide uppercase">Explore</p>
+</a>
+<div class="relative -top-8">
+<button class="bg-primary text-white size-14 rounded-full shadow-lg shadow-primary/40 flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">bar_chart</span>
+<p class="text-[10px] font-bold tracking-wide uppercase">Stats</p>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-bold tracking-wide uppercase">Profile</p>
+</a>
+</nav>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .font-variation-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</body></html>

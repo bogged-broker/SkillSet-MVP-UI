@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Weekly Milestone - Spark</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+        }
+        .spark-gradient {
+            background: linear-gradient(135deg, #f48c25 0%, #ffb366 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex min-h-screen w-full flex-col max-w-md mx-auto overflow-x-hidden border-x border-primary/10">
+<!-- Header -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+<div class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center cursor-pointer">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Weekly Milestone</h2>
+</div>
+<!-- Hero Section -->
+<div class="px-4 py-4">
+<div class="relative w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden rounded-xl min-h-[200px] spark-gradient" data-alt="Abstract orange and gold celebratory sparkles pattern">
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="text-white flex flex-col items-center">
+<span class="material-symbols-outlined text-6xl mb-2" style="font-variation-settings: 'FILL' 1">emoji_events</span>
+<span class="text-2xl font-bold">Incredible Week!</span>
+</div>
+</div>
+</div>
+</div>
+<div class="px-4 text-center pb-6">
+<h1 class="text-slate-900 dark:text-slate-100 tracking-tight text-[28px] font-bold leading-tight pt-2">Weekly Summary</h1>
+<p class="text-slate-600 dark:text-slate-400 text-base font-normal leading-normal pt-1">Consistent effort leads to big changes. Ready for next week?</p>
+</div>
+<!-- Weekly Progress Timeline -->
+<div class="px-4 mb-6">
+<div class="bg-white dark:bg-background-dark/50 border border-primary/10 p-4 rounded-xl shadow-sm">
+<h3 class="text-sm font-semibold uppercase tracking-wider text-primary mb-4">Activity Timeline</h3>
+<div class="flex justify-between items-center">
+<div class="flex flex-col items-center gap-2">
+<span class="text-[10px] font-medium text-slate-400">MON</span>
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">check</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="text-[10px] font-medium text-slate-400">TUE</span>
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">check</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="text-[10px] font-medium text-slate-400">WED</span>
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">check</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="text-[10px] font-medium text-slate-400">THU</span>
+<div class="w-10 h-10 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-xl">close</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="text-[10px] font-medium text-slate-400">FRI</span>
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">check</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="text-[10px] font-medium text-slate-400">SAT</span>
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">check</span>
+</div>
+</div>
+<div class="flex flex-col items-center gap-2">
+<span class="text-[10px] font-medium text-slate-400">SUN</span>
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-xl">check</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-2 gap-4 px-4 mb-6">
+<div class="bg-primary/10 p-4 rounded-xl flex flex-col gap-1 border border-primary/20">
+<span class="material-symbols-outlined text-primary mb-1">bolt</span>
+<span class="text-2xl font-bold text-slate-900 dark:text-slate-100">1,240</span>
+<span class="text-xs text-slate-500 font-medium">Sparks Earned</span>
+</div>
+<div class="bg-primary/10 p-4 rounded-xl flex flex-col gap-1 border border-primary/20">
+<span class="material-symbols-outlined text-primary mb-1">task_alt</span>
+<span class="text-2xl font-bold text-slate-900 dark:text-slate-100">6/7</span>
+<span class="text-xs text-slate-500 font-medium">Challenges Done</span>
+</div>
+<div class="bg-primary/10 p-4 rounded-xl flex flex-col gap-1 border border-primary/20">
+<span class="material-symbols-outlined text-primary mb-1">local_fire_department</span>
+<span class="text-2xl font-bold text-slate-900 dark:text-slate-100">3 Days</span>
+<span class="text-xs text-slate-500 font-medium">Best Streak</span>
+</div>
+<div class="bg-primary/10 p-4 rounded-xl flex flex-col gap-1 border border-primary/20">
+<span class="material-symbols-outlined text-primary mb-1">psychology</span>
+<span class="text-xl font-bold text-slate-900 dark:text-slate-100 leading-tight">Discipline</span>
+<span class="text-xs text-slate-500 font-medium">Top Category</span>
+</div>
+</div>
+<!-- New Rewards -->
+<div class="px-4 mb-8">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold mb-3">New Rewards Unlocked</h3>
+<div class="flex gap-4 overflow-x-auto pb-2 scrollbar-hide">
+<div class="flex-shrink-0 w-32 bg-white dark:bg-slate-800 p-4 rounded-xl border border-primary/10 text-center shadow-sm">
+<div class="w-12 h-12 bg-primary/20 rounded-full mx-auto flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-primary">military_tech</span>
+</div>
+<p class="text-xs font-bold leading-tight">Focus Master Badge</p>
+</div>
+<div class="flex-shrink-0 w-32 bg-white dark:bg-slate-800 p-4 rounded-xl border border-primary/10 text-center shadow-sm">
+<div class="w-12 h-12 bg-primary/20 rounded-full mx-auto flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-primary">auto_awesome</span>
+</div>
+<p class="text-xs font-bold leading-tight">Rare Spark Trail</p>
+</div>
+<div class="flex-shrink-0 w-32 bg-white dark:bg-slate-800 p-4 rounded-xl border border-primary/10 text-center shadow-sm opacity-50">
+<div class="w-12 h-12 bg-slate-100 dark:bg-slate-700 rounded-full mx-auto flex items-center justify-center mb-2">
+<span class="material-symbols-outlined text-slate-400">lock</span>
+</div>
+<p class="text-xs font-bold leading-tight">Next: Streak King</p>
+</div>
+</div>
+</div>
+<!-- CTA Action -->
+<div class="px-4 pb-12 mt-auto">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg flex items-center justify-center gap-2">
+                Keep the Momentum
+                <span class="material-symbols-outlined">trending_up</span>
+</button>
+</div>
+<!-- Bottom Navigation -->
+<div class="flex gap-2 border-t border-primary/10 bg-background-light dark:bg-background-dark px-4 pb-6 pt-2 mt-auto sticky bottom-0">
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">ads_click</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Challenges</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">emoji_events</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Milestones</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-end gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium leading-normal tracking-[0.015em]">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Spark - Choose Your Focus</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        input[type="radio"]:checked + div {
+            border-color: #f48c25;
+            background-color: rgba(244, 140, 37, 0.05);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col max-w-md mx-auto overflow-x-hidden">
+<!-- Header Section -->
+<header class="flex items-center p-4 pb-2 justify-between">
+<button class="text-slate-900 dark:text-slate-100 flex size-10 items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Focus Area</h2>
+</header>
+<!-- Progress Indicator (Step 2 of 2) -->
+<div class="flex w-full flex-row items-center justify-center gap-3 py-6">
+<div class="h-1.5 w-12 rounded-full bg-primary/20"></div>
+<div class="h-1.5 w-12 rounded-full bg-primary"></div>
+</div>
+<!-- Main Title -->
+<div class="px-6 pt-4 pb-2">
+<h1 class="text-slate-900 dark:text-slate-100 text-3xl font-extrabold leading-tight tracking-tight">
+                What is your focus today?
+            </h1>
+<p class="text-slate-600 dark:text-slate-400 mt-2 text-sm">
+                Select the area you'd like to prioritize in your journey.
+            </p>
+</div>
+<!-- Selection List -->
+<form class="flex flex-col gap-3 p-6 flex-grow">
+<!-- Discipline Card -->
+<label class="relative cursor-pointer group">
+<input checked="" class="peer sr-only" name="focus_area" type="radio" value="discipline"/>
+<div class="flex items-center gap-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 p-4 transition-all hover:border-primary/50 peer-checked:border-primary peer-checked:bg-primary/5">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">fitness_center</span>
+</div>
+<div class="flex grow flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Discipline</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Build consistency and daily routine</p>
+</div>
+<div class="flex size-6 items-center justify-center">
+<div class="size-5 rounded-full border-2 border-slate-300 dark:border-slate-700 peer-checked:border-primary flex items-center justify-center">
+<div class="size-2.5 rounded-full bg-primary scale-0 transition-transform peer-checked:scale-100" style="background-color: transparent;"></div>
+</div>
+</div>
+</div>
+</label>
+<!-- Mindset Card -->
+<label class="relative cursor-pointer group">
+<input class="peer sr-only" name="focus_area" type="radio" value="mindset"/>
+<div class="flex items-center gap-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 p-4 transition-all hover:border-primary/50 peer-checked:border-primary peer-checked:bg-primary/5">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">psychology</span>
+</div>
+<div class="flex grow flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Mindset</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Develop a growth-oriented outlook</p>
+</div>
+</div>
+</label>
+<!-- Health Card -->
+<label class="relative cursor-pointer group">
+<input class="peer sr-only" name="focus_area" type="radio" value="health"/>
+<div class="flex items-center gap-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 p-4 transition-all hover:border-primary/50 peer-checked:border-primary peer-checked:bg-primary/5">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<div class="flex grow flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Health</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Physical and mental well-being</p>
+</div>
+</div>
+</label>
+<!-- Social Courage Card -->
+<label class="relative cursor-pointer group">
+<input class="peer sr-only" name="focus_area" type="radio" value="social_courage"/>
+<div class="flex items-center gap-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 p-4 transition-all hover:border-primary/50 peer-checked:border-primary peer-checked:bg-primary/5">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div class="flex grow flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Social Courage</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Overcome anxiety and connect</p>
+</div>
+</div>
+</label>
+<!-- Creativity Card -->
+<label class="relative cursor-pointer group">
+<input class="peer sr-only" name="focus_area" type="radio" value="creativity"/>
+<div class="flex items-center gap-4 rounded-xl border-2 border-slate-200 dark:border-slate-800 p-4 transition-all hover:border-primary/50 peer-checked:border-primary peer-checked:bg-primary/5">
+<div class="flex size-12 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<div class="flex grow flex-col">
+<p class="text-slate-900 dark:text-slate-100 text-base font-bold">Creativity</p>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Unlock your artistic potential</p>
+</div>
+</div>
+</label>
+</form>
+<!-- Bottom Action -->
+<div class="sticky bottom-0 bg-background-light dark:bg-background-dark p-6 pt-2">
+<button class="flex w-full cursor-pointer items-center justify-center rounded-xl bg-primary h-14 px-5 text-white text-lg font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all active:scale-[0.98]">
+<span class="truncate">Start Your Journey</span>
+</button>
+<p class="text-center text-xs text-slate-400 dark:text-slate-500 mt-4">
+                You can change this focus area at any time in settings.
+            </p>
+</div>
+<!-- Decorative Element -->
+<div class="fixed -bottom-24 -left-24 size-64 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+<div class="fixed -top-24 -right-24 size-64 bg-primary/5 rounded-full blur-3xl pointer-events-none"></div>
+</div>
+</body></html>

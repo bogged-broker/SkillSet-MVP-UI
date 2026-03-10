@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#f48c25",
+              "background-light": "#f8f7f5",
+              "background-dark": "#221910",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<header class="flex items-center px-4 py-4 sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md z-10 border-b border-primary/10">
+<button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold ml-2 flex-1">Share Achievement</h1>
+<button class="bg-primary text-white px-6 py-2 rounded-full font-semibold text-sm shadow-lg shadow-primary/20 hover:bg-primary/90 transition-all">
+            Post
+        </button>
+</header>
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Achievement Card -->
+<div class="p-4">
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 border border-primary/20 p-6 flex flex-col items-center text-center">
+<div class="absolute top-0 right-0 p-4 opacity-10">
+<span class="material-symbols-outlined text-8xl">workspace_premium</span>
+</div>
+<div class="w-32 h-32 rounded-full bg-primary flex items-center justify-center mb-4 shadow-xl shadow-primary/30 border-4 border-white dark:border-slate-800">
+<span class="material-symbols-outlined text-white text-6xl">military_tech</span>
+</div>
+<span class="text-xs font-bold tracking-widest text-primary uppercase mb-1">Achievement Unlocked</span>
+<h2 class="text-2xl font-bold mb-2">Master of Discipline</h2>
+<div class="flex items-center gap-2 bg-primary/10 px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-primary text-sm">bolt</span>
+<span class="text-primary font-bold text-sm">+100 Sparks</span>
+</div>
+</div>
+</div>
+<!-- Personal Message -->
+<div class="px-4 py-2">
+<div class="flex gap-3 items-start bg-white dark:bg-slate-800/50 p-4 rounded-xl border border-primary/5 shadow-sm">
+<div class="w-10 h-10 rounded-full bg-primary/20 shrink-0 overflow-hidden border border-primary/20">
+<img class="w-full h-full object-cover" data-alt="User profile avatar smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB25qBmMbF1D2dfl50e7T3f6fFTCpcRsnpmHnqBQ9WkE8TMR3EOYjIxHBwM2u-IomoITnyvqA9z9bphEFo4pJjT9eajpYWx8ZgH0-TxjpY7KBWfUgEVUIwLOImTo9Ido_bMxG4WtRQvLg-VcHge3AnEiDEDV0w3HDnKF0S5bUtZyFLkHASnjlJZwMFl58U_NqMy2iq6UhBn4-L_Dqfd4achxvZ8Z_iSYWyNyXihDdOvKEjHi97e5gUS8TIrwZ0bCWUuphPy2oiknw"/>
+</div>
+<div class="flex-1">
+<textarea class="w-full bg-transparent border-none focus:ring-0 p-0 text-base placeholder:text-slate-400 resize-none min-h-[80px]" placeholder="Add a personal message about your progress..."></textarea>
+<div class="flex justify-between items-center mt-2 pt-2 border-t border-slate-100 dark:border-slate-700">
+<div class="flex gap-2">
+<button class="p-1 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">sentiment_satisfied</span>
+</button>
+<button class="p-1 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">alternate_email</span>
+</button>
+<button class="p-1 text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">image</span>
+</button>
+</div>
+<span class="text-xs text-slate-400">0/280</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Suggested Friends -->
+<div class="py-6">
+<div class="flex items-center justify-between px-4 mb-4">
+<h3 class="font-bold text-lg">Send directly to</h3>
+<button class="text-primary text-sm font-semibold">See All</button>
+</div>
+<div class="flex gap-4 overflow-x-auto px-4 hide-scrollbar">
+<!-- Friend 1 -->
+<div class="flex flex-col items-center gap-2 min-w-[70px]">
+<div class="relative">
+<div class="w-14 h-14 rounded-full border-2 border-primary p-0.5">
+<img class="w-full h-full rounded-full object-cover" data-alt="Close friend profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4dTejpnzscE71gY5rxJYh4wfXyxID4KuRFa31K3rGrxus4PZVcEYC1U5V9fK-dEpOXp6I7fm5_LCJIWNh6lRxNGuDuiCEO4aZ-J72rXzVktzcs3VnKm2On07LJCE1cXXOhbuWG5tvlEfNr3i1VneAOYsBgN128cZCF4IA9w95JF-vvAIpiAPYc0fMxhXpEDeT2E1J_ZXDvYCMWQn4Xg17LOW0me90IevTovZZV5YFcKlCO2m_4-f4AQfrDqdgjaJrxLXXLktTyA"/>
+</div>
+<div class="absolute bottom-0 right-0 w-4 h-4 bg-green-500 border-2 border-white dark:border-slate-800 rounded-full"></div>
+</div>
+<span class="text-xs font-medium truncate w-full text-center">Sarah J.</span>
+</div>
+<!-- Friend 2 -->
+<div class="flex flex-col items-center gap-2 min-w-[70px]">
+<div class="w-14 h-14 rounded-full border-2 border-transparent p-0.5">
+<img class="w-full h-full rounded-full object-cover" data-alt="Male friend profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvkTRuF3rfb_yXnPD8Gt6qetDsbxPCrUIN087CHpYuv5R-WTzJsjHl9oDc9n9ouY2_kILOqD6RGTatLjX9LDwQ2Kc8QwTGNjYT8hlgdOtKAoaD-tcWqNlpAyLAVi_Rdzkk4Vw8P4aafEZgbThj9t4yGIZxUntfbr7HE2_gcHPQZ9m7IXmh3o13lU5ZFSzpKQKeGeiF_dkhBFtSTkAG-PIpDoAoL9sjbLojtu81--TUUOT6g9U3iPkj_TBZ95KsctE-ZkRNsfpNOQ"/>
+</div>
+<span class="text-xs font-medium truncate w-full text-center">Mike Ross</span>
+</div>
+<!-- Friend 3 -->
+<div class="flex flex-col items-center gap-2 min-w-[70px]">
+<div class="w-14 h-14 rounded-full border-2 border-transparent p-0.5">
+<img class="w-full h-full rounded-full object-cover" data-alt="Female teammate profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhfXeawtfxeOmCtic88MgqeNpgjpB0XSM9JakH_1nNviltR97JWb6l9c9sC0GNioegqefKKyn1tLMJXtL4wzfuqmNOtrDHhr9sSlO3Iz8721uY2Dvpu5U4iKWWx2Fo3qTureVoziM96-irmt2N1_kKJNACtfYI5oXe0z_9vQGo99kVMEInApq02vUTdJ3xkllIPCQRhP3QNlhFHJQrXd-XJlR6ohc0gCNk_lWrJnIcdQFQ6L3zPkgG4eDI5I9eOvaXEHNM3T1AFA"/>
+</div>
+<span class="text-xs font-medium truncate w-full text-center">Elena G.</span>
+</div>
+<!-- Friend 4 -->
+<div class="flex flex-col items-center gap-2 min-w-[70px]">
+<div class="w-14 h-14 rounded-full border-2 border-transparent p-0.5">
+<img class="w-full h-full rounded-full object-cover" data-alt="Gym buddy profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABrP_Y692KiMysLfMENUDD7ZY9WyI4FLYr6ydKGMgOzcsRj8O13-5oleSbhT5Yr3RPlkxuKxP6t_KJF5K-XdtwQtin7HGN_E_uikuJPxQ6mydx1gFDWruY9Ae7IUflQHMT5EKB8V2ieWh-mFHegobGEpNVm0vobAYMu5Yz1X9tJ02IXcF3t3IU0xegs_9qXRyAYUaEQXcc0XtEy_wHkWrHk9HXaqazLARtAVD-tSqqlHeOhIQ0LMsEg5-Fu4ARMOMcnFoE0-hhAw"/>
+</div>
+<span class="text-xs font-medium truncate w-full text-center">David K.</span>
+</div>
+<!-- Search more -->
+<div class="flex flex-col items-center gap-2 min-w-[70px]">
+<div class="w-14 h-14 rounded-full bg-primary/10 flex items-center justify-center border-2 border-dashed border-primary/30">
+<span class="material-symbols-outlined text-primary">add</span>
+</div>
+<span class="text-xs font-medium">Add</span>
+</div>
+</div>
+</div>
+<!-- Social Grid -->
+<div class="px-4 py-4">
+<h3 class="font-bold text-lg mb-4">Share to social</h3>
+<div class="grid grid-cols-4 gap-4">
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">camera</span>
+</div>
+<span class="text-xs font-medium">Instagram</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-xl bg-[#25D366] flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">chat</span>
+</div>
+<span class="text-xs font-medium">WhatsApp</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-xl bg-[#1DA1F2] flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">close</span>
+</div>
+<span class="text-xs font-medium">X (Twitter)</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-xl bg-[#4267B2] flex items-center justify-center text-white shadow-lg group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">social_leaderboard</span>
+</div>
+<span class="text-xs font-medium">Facebook</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-xl bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-slate-700 dark:text-slate-200 shadow-md group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">link</span>
+</div>
+<span class="text-xs font-medium">Copy Link</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-xl bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-slate-700 dark:text-slate-200 shadow-md group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">download</span>
+</div>
+<span class="text-xs font-medium">Save Image</span>
+</button>
+<button class="flex flex-col items-center gap-2 group">
+<div class="w-12 h-12 rounded-xl bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-slate-700 dark:text-slate-200 shadow-md group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">more_horiz</span>
+</div>
+<span class="text-xs font-medium">More</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-background-light dark:bg-background-dark border-t border-primary/10 px-4 py-2 flex justify-between items-center z-20">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">target</span>
+<span class="text-[10px] font-bold">Goals</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">group</span>
+<span class="text-[10px] font-bold">Community</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</a>
+</nav>
+</body></html>

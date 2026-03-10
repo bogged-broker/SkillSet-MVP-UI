@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Recovery Challenge - Spark</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex h-auto min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden max-w-md mx-auto shadow-2xl">
+<!-- Header -->
+<div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between border-b border-primary/10">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center cursor-pointer hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-10">Recovery Challenge</h2>
+</div>
+<!-- Urgency Indicator / Countdown -->
+<div class="bg-primary/10 dark:bg-primary/5 mx-4 mt-6 rounded-xl p-6 border border-primary/20">
+<h4 class="text-primary text-xs font-bold leading-normal tracking-widest text-center uppercase mb-4">Time Remaining to Save Your Streak</h4>
+<div class="flex gap-4 justify-center">
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-16 w-16 items-center justify-center rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-primary/30">
+<p class="text-primary text-2xl font-bold leading-tight">01</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase">Hours</p>
+</div>
+<div class="flex items-center text-primary font-bold text-2xl mb-6">:</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-16 w-16 items-center justify-center rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-primary/30">
+<p class="text-primary text-2xl font-bold leading-tight">54</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase">Minutes</p>
+</div>
+<div class="flex items-center text-primary font-bold text-2xl mb-6">:</div>
+<div class="flex flex-col items-center gap-2">
+<div class="flex h-16 w-16 items-center justify-center rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-primary/30">
+<p class="text-primary text-2xl font-bold leading-tight">22</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-xs font-medium uppercase">Seconds</p>
+</div>
+</div>
+</div>
+<!-- The Stakes Section -->
+<div class="px-4 py-6">
+<div class="flex items-center justify-between p-4 bg-gradient-to-r from-primary to-orange-600 rounded-xl text-white shadow-lg">
+<div class="flex items-center gap-3">
+<div class="bg-white/20 p-2 rounded-lg">
+<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1">local_fire_department</span>
+</div>
+<div>
+<p class="text-xs font-medium opacity-90">STREAK PROTECTION</p>
+<p class="text-lg font-bold">Restore 12-Day Streak</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-3xl opacity-50">verified</span>
+</div>
+</div>
+<!-- The Task Card -->
+<div class="px-4 pb-6">
+<div class="flex flex-col items-stretch justify-start rounded-xl overflow-hidden shadow-md bg-white dark:bg-slate-800 border border-slate-100 dark:border-slate-700">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover relative" data-alt="Person walking outdoors in a park at sunset" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDYFm1-28hhIfxl9q_Dl_0Okw4wXLRtXylRxptiKkhaqHc0dzZCJlQmNyAu5opcqPdDXGyqXAEEsbMM8Wnwj-e5H9CG_pqKEj1KJKg0h0mcqvgj4zJYnm_zrUEEAEoWB5Nym8Ahb_OV9hxvNy8MGQG7eWm2XKxhdbykmfXxv_lADQqkQXKb329yaOj_LLzLtavcjdlzX6JpWckjfMHsg_RT_dgPxlqfpg8GN1_VM2U_33hbiZEG69GIumQS7sb1TYjSlC_ZzwdVhw");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<span class="bg-primary text-white text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider">Quick Task</span>
+</div>
+</div>
+<div class="flex w-full flex-col items-stretch justify-center gap-2 p-5">
+<p class="text-primary text-sm font-bold leading-normal uppercase">Active Recovery</p>
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight">Take a 5-minute brisk walk</p>
+<p class="text-slate-500 dark:text-slate-400 text-base font-normal leading-relaxed mt-1">
+                        Get your heart rate up and clear your mind to reconnect with your goals. A short burst of movement is all you need to stay in the zone.
+                    </p>
+<div class="mt-4 p-3 bg-background-light dark:bg-slate-700/50 rounded-lg flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">info</span>
+<p class="text-slate-600 dark:text-slate-300 text-xs italic">
+                            "The hardest part of getting back on track is simply starting again."
+                        </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Call to Action -->
+<div class="px-4 mt-auto pb-8">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-lg shadow-primary/25 transition-all flex items-center justify-center gap-2 group">
+<span class="material-symbols-outlined group-active:scale-95 transition-transform">task_alt</span>
+                Complete &amp; Restore Streak
+            </button>
+<p class="text-center text-slate-400 dark:text-slate-500 text-xs mt-4">
+                By completing this task, your streak will be updated instantly.
+            </p>
+</div>
+<!-- Bottom Nav Placeholder -->
+<div class="flex gap-2 border-t border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 pb-6 pt-3 mt-4">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">fitness_center</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Workouts</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">bolt</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Recovery</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">group</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Social</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-[10px] font-medium leading-normal tracking-wide">Profile</p>
+</a>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Plus Jakarta Sans", sans-serif;
+        }
+        .radio-custom:checked {
+            background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3ccircle cx='8' cy='8' r='3'/%3e%3c/svg%3e");
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full max-w-md mx-auto flex-col overflow-x-hidden">
+<!-- Top App Bar -->
+<div class="flex items-center p-4 pb-2 justify-between">
+<button class="text-slate-900 dark:text-slate-100 flex size-12 shrink-0 items-center justify-center hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-12">Personalization</h2>
+</div>
+<!-- Progress Section -->
+<div class="flex flex-col gap-3 p-4">
+<div class="flex gap-6 justify-between">
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium leading-normal">Step 2 of 5</p>
+<p class="text-primary text-sm font-bold leading-normal">40% Complete</p>
+</div>
+<div class="rounded-full bg-primary/20 h-2 w-full overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 40%;"></div>
+</div>
+</div>
+<!-- Illustration / Hero Area -->
+<div class="flex flex-col items-center justify-center py-8 px-4">
+<div class="relative w-48 h-48 bg-primary/10 rounded-full flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary !text-7xl">schedule</span>
+<div class="absolute -top-2 -right-2 bg-primary text-white p-3 rounded-full shadow-lg">
+<span class="material-symbols-outlined !text-2xl">timer</span>
+</div>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 tracking-tight text-2xl md:text-3xl font-extrabold leading-tight text-center">
+                How much time can you commit daily?
+            </h2>
+<p class="text-slate-500 dark:text-slate-400 text-center mt-3 max-w-xs">
+                Consistency is key. Pick a goal that feels achievable for your current lifestyle.
+            </p>
+</div>
+<!-- Options List -->
+<div class="flex flex-col gap-4 p-4 mb-auto">
+<label class="group flex items-center gap-4 rounded-xl border-2 border-primary/10 dark:border-primary/5 bg-white dark:bg-slate-800/50 p-5 flex-row-reverse cursor-pointer hover:border-primary transition-all has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input checked="" class="radio-custom h-6 w-6 border-2 border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 checked:bg-primary checked:border-primary" name="daily_time" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex items-center gap-2">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">3 mins</p>
+<span class="bg-primary/10 text-primary text-[10px] uppercase font-bold px-2 py-0.5 rounded-full">Easy Start</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal mt-1">Quick burst to keep the habit alive.</p>
+</div>
+</label>
+<label class="group flex items-center gap-4 rounded-xl border-2 border-primary/10 dark:border-primary/5 bg-white dark:bg-slate-800/50 p-5 flex-row-reverse cursor-pointer hover:border-primary transition-all has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input class="radio-custom h-6 w-6 border-2 border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 checked:bg-primary checked:border-primary" name="daily_time" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex items-center gap-2">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">5 mins</p>
+<span class="bg-primary/10 text-primary text-[10px] uppercase font-bold px-2 py-0.5 rounded-full">Popular</span>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal mt-1">Steady progress for meaningful growth.</p>
+</div>
+</label>
+<label class="group flex items-center gap-4 rounded-xl border-2 border-primary/10 dark:border-primary/5 bg-white dark:bg-slate-800/50 p-5 flex-row-reverse cursor-pointer hover:border-primary transition-all has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input class="radio-custom h-6 w-6 border-2 border-slate-300 dark:border-slate-600 bg-transparent text-primary focus:ring-primary focus:ring-offset-0 checked:bg-primary checked:border-primary" name="daily_time" type="radio"/>
+<div class="flex grow flex-col">
+<div class="flex items-center gap-2">
+<p class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">10 mins</p>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-normal leading-normal mt-1">Deep focus for those who want fast results.</p>
+</div>
+</label>
+</div>
+<!-- Footer Action -->
+<div class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-6">
+<button class="w-full flex cursor-pointer items-center justify-center overflow-hidden rounded-xl h-14 px-5 bg-primary text-white text-lg font-bold leading-normal tracking-wide shadow-lg shadow-primary/20 hover:brightness-105 active:scale-[0.98] transition-all">
+<span class="truncate">Continue</span>
+<span class="material-symbols-outlined ml-2">chevron_right</span>
+</button>
+<p class="text-center text-slate-400 dark:text-slate-600 text-xs mt-4">You can change this anytime in settings</p>
+</div>
+</div>
+</body></html>

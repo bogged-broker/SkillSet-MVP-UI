@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative mx-auto max-w-md bg-background-light dark:bg-background-dark min-h-screen flex flex-col shadow-2xl">
+<!-- Header -->
+<header class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-primary/10">
+<div class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-primary/10 cursor-pointer transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+</div>
+<h1 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">Deep Dive Programs</h1>
+<div class="flex size-10 items-center justify-end">
+<button class="flex size-10 cursor-pointer items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">search</span>
+</button>
+</div>
+</header>
+<!-- Hero Section -->
+<div class="px-4 pt-6 pb-2">
+<div class="relative overflow-hidden rounded-xl bg-primary/10 p-6 flex flex-col gap-2">
+<div class="absolute -right-8 -top-8 size-32 rounded-full bg-primary/20 blur-2xl"></div>
+<span class="text-primary font-bold text-xs uppercase tracking-widest">New Feature</span>
+<h2 class="text-2xl font-extrabold tracking-tight">7-Day Sprints</h2>
+<p class="text-sm opacity-80 leading-relaxed">High-intensity growth protocols designed to rewire your habits in just one week.</p>
+</div>
+</div>
+<!-- Sprints List -->
+<main class="flex-1 overflow-y-auto px-4 py-4 flex flex-col gap-6">
+<!-- Sprint Card 1: Social Courage -->
+<div class="group @container">
+<div class="flex flex-col overflow-hidden rounded-xl border border-primary/5 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md transition-shadow">
+<div class="relative w-full aspect-video bg-cover bg-center" data-alt="People talking and laughing in a social setting" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD3eI9US-avCotMokEcjufqa3vII19cWozAMDW3GS2RqY3hgyEssuI4_l0wsNWKIvG55aQNr8FvQ4uhFAzMcLVis3gqfGCtTKXy0VyMypAKhqGLRMTG0slDHeUunC0vBpoJjtW3GdJ8f_bCwGF0X1iSnvkbKkcZYM2nzeeP6SDrolQO4tGoJh0ZFf4Oufk93kyJgkwZA3tAjCoDJ-p0XixrpT2a5yziHujb85UKeAk_o-wypfcp1Lyltp31gaMyx6J1musy0wM2Gw");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="absolute bottom-3 left-3 flex items-center gap-2">
+<span class="bg-primary text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">Popular</span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h3 class="text-lg font-bold tracking-tight">Social Courage Sprint</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Master social interactions and overcome anxiety through daily exposure tasks.</p>
+</div>
+<div class="flex items-center gap-2 py-2 border-y border-primary/5">
+<span class="material-symbols-outlined text-primary text-sm">flag</span>
+<p class="text-xs font-medium text-slate-500 dark:text-slate-400">Goal: Initiate 3 conversations daily.</p>
+</div>
+<div class="flex items-center justify-between mt-1">
+<div class="flex -space-x-2">
+<div class="size-6 rounded-full border-2 border-white dark:border-slate-900 bg-slate-200" data-alt="User avatar 1" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAWojaCZ_0h8cyodab2VKcQ2hlv_QyyyVPywg8Yw9tKhq7IopkzOtI58diINsv2ha9pvxxot5S3ppieQW-7xq2v8WjKwMmgoWGV7cn_-Fd_1cVqthd3N1JnTzTV92IWRZ_bsLI6oyFeSAb1Fo_Jhan-MS7yj757pNBAgB2CMOQ8Rv2ENKIW3OZUIbbEt7f_EB_cX0SGjwIlhDRBOvfyTAAFh4viJUJxgpzk_7WZO571eVRlh7jC8Y-lKfJQjAySg_ABvZj5Lk1eyw')"></div>
+<div class="size-6 rounded-full border-2 border-white dark:border-slate-900 bg-slate-200" data-alt="User avatar 2" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBKl0lM2C49TWa-Q6_hDzPXXSl6euusYdzPt5GPRsDzxMyPENWio_x5iwAYvIPsGVCglBPVQ4XJdI8hMIEaSj0wnW1BKm8386NwKGFGQM-ECpWXuVE67Mlicm8yFXTamPAN-_Tz_iwb6n-OOIK_7uHbmE1D1UroDE81qIY8g5rpW8QyMe0jCOWBtNGIebMLGv383rovLFIuhGeSKrO1CVWKLvE2eAQXvLqyNxs5GhEpoalWt33nuwQnlSJ9Oa1TUPvsmqxydjrc9A')"></div>
+<div class="size-6 rounded-full border-2 border-white dark:border-slate-900 bg-slate-200 flex items-center justify-center text-[8px] font-bold">+12k</div>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-bold transition-all transform active:scale-95 shadow-sm">
+                                Join Sprint
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Sprint Card 2: Discipline Mastery -->
+<div class="group @container">
+<div class="flex flex-col overflow-hidden rounded-xl border border-primary/5 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md transition-shadow">
+<div class="relative w-full aspect-video bg-cover bg-center" data-alt="Modern minimalist workspace with a watch" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDS33hwmqjRORLpG6JLbI_VbvfQf55dUtJQxxA6MfJ9pVbGstK67YkkODIijxHMcCVya3Vy7EacEdfn51JdlUnt2zAeuUOHYsV3mb29XS2URpuFoxWH0HFomjWaqIOwMLeCJTXciazD6ZoNNBE_jGYH1pQZ7KX1RGrc0n0-br4bC4xxJQYbnnAAmzz73UXiNZDA5LVmMp4PFDECou1pVSqKc8ilLEY2EgJPtrKgZPL7UcUchHXoAr6TUYfzhSi8ehqzH0jHpbI4ZA");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h3 class="text-lg font-bold tracking-tight">Discipline Mastery</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Build unshakable habits and focus through rigorous daily deep work routines.</p>
+</div>
+<div class="flex items-center gap-2 py-2 border-y border-primary/5">
+<span class="material-symbols-outlined text-primary text-sm">timer</span>
+<p class="text-xs font-medium text-slate-500 dark:text-slate-400">Goal: Complete 100% of deep work blocks.</p>
+</div>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined text-xs">group</span>
+<span class="text-[10px] font-medium">8.4k participating</span>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-bold transition-all transform active:scale-95 shadow-sm">
+                                Join Sprint
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Sprint Card 3: Creativity Kickstart -->
+<div class="group @container">
+<div class="flex flex-col overflow-hidden rounded-xl border border-primary/5 bg-white dark:bg-slate-900 shadow-sm hover:shadow-md transition-shadow">
+<div class="relative w-full aspect-video bg-cover bg-center" data-alt="Abstract colorful art supplies on a desk" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBK-WXC6gj6apaIZ3YsUUETgSNSQ71vXEFIPh5UdqZQY3Vzer94aGEqQcpMxR9Rf6wrkIeZGGPv2evEC8mqGAGU4OFFoecU8bfLMT-E4DE8-BkCuMctadJsJM7uNd-xoUoFhwXcZ_NxESnx05Hoo4C9WBa0vMqw7xZLY_l65jmV3_x60vmKzgzyuBH4q0RTmRogPLUG2G7i7Z23kUTZgH2O8mX_DM-Q0SCb7zbXOYC4VzIQr3yipJ701VLhFPyvnU2DLMOE_a3AJQ");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<h3 class="text-lg font-bold tracking-tight">Creativity Kickstart</h3>
+<p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Unlock your creative potential with daily ideation and creation prompts.</p>
+</div>
+<div class="flex items-center gap-2 py-2 border-y border-primary/5">
+<span class="material-symbols-outlined text-primary text-sm">lightbulb</span>
+<p class="text-xs font-medium text-slate-500 dark:text-slate-400">Goal: Generate 10 new ideas daily.</p>
+</div>
+<div class="flex items-center justify-between mt-1">
+<div class="flex items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined text-xs">grade</span>
+<span class="text-[10px] font-medium">Top Rated Sprint</span>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white px-5 py-2 rounded-lg text-sm font-bold transition-all transform active:scale-95 shadow-sm">
+                                Join Sprint
+                            </button>
+</div>
+</div>
+</div>
+</div>
+<div class="h-12"></div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="sticky bottom-0 border-t border-primary/10 bg-background-light dark:bg-background-dark px-4 pb-6 pt-2">
+<div class="flex gap-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">home</span>
+<p class="text-[10px] font-medium leading-none">Home</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">target</span>
+<p class="text-[10px] font-bold leading-none">Sprints</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">book_2</span>
+<p class="text-[10px] font-medium leading-none">Library</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined text-2xl">person</span>
+<p class="text-[10px] font-medium leading-none">Profile</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

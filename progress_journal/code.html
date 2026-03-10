@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Spark - Progress Journal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex min-h-screen w-full max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark overflow-x-hidden border-x border-primary/10">
+<!-- Header -->
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 flex items-center justify-between border-b border-primary/10">
+<button class="size-10 flex items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">arrow_back</span>
+</button>
+<h1 class="text-lg font-bold tracking-tight">Growth Journal</h1>
+<button class="size-10 flex items-center justify-center rounded-full hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100">settings</span>
+</button>
+</header>
+<!-- Profile Summary Section -->
+<section class="p-6 flex flex-col items-center">
+<div class="relative mb-4">
+<div class="size-28 rounded-full bg-gradient-to-tr from-primary to-primary/40 p-1">
+<div class="w-full h-full rounded-full bg-background-light dark:bg-background-dark flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up portrait of a smiling person" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqf_i6egY7epYJb9bCTKl2PHGKdagTwySA08xmQ1cFs4o5OpbIyex5qXjOkwQPShHbvDqFYjf3CEtVZCw7NnJVcFSgviUjfM_HtY5lk6guQCRsYpgIc3hPOk8JThmw1xwz7NGLNx_R-9hUS_pqiJnDVw3rPdrMnvo6ndVn6vowS1gwTOV9dreKBwyXJZZkzi0xQAukEOeW1uNOtC4Tm4ty_Jzm5rAA_sdrpvAV1cAB1EcIQ_j3xKMo1d59TTTHDCHpD6OAfGw6Bw"/>
+</div>
+</div>
+<div class="absolute -bottom-1 -right-1 bg-primary text-white size-8 rounded-full border-4 border-background-light dark:border-background-dark flex items-center justify-center font-bold text-xs">
+                    12
+                </div>
+</div>
+<div class="text-center">
+<h2 class="text-2xl font-extrabold text-slate-900 dark:text-slate-100">Spark Level 12</h2>
+<div class="flex items-center justify-center gap-2 mt-1">
+<span class="material-symbols-outlined text-primary text-sm font-fill">bolt</span>
+<p class="text-slate-600 dark:text-slate-400 font-medium">2,450 Sparks Earned</p>
+</div>
+<div class="inline-block mt-3 px-3 py-1 bg-primary/10 rounded-full border border-primary/20">
+<p class="text-primary text-xs font-bold uppercase tracking-wider">Master of Discipline</p>
+</div>
+</div>
+</section>
+<!-- Stats Grid -->
+<section class="px-4 grid grid-cols-2 gap-4">
+<div class="bg-primary/5 dark:bg-primary/10 p-5 rounded-xl border border-primary/10">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-lg">local_fire_department</span>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium">Current Streak</p>
+</div>
+<div class="flex items-baseline gap-2">
+<p class="text-2xl font-bold">15 Days</p>
+<p class="text-green-600 text-xs font-bold">+3%</p>
+</div>
+</div>
+<div class="bg-primary/5 dark:bg-primary/10 p-5 rounded-xl border border-primary/10">
+<div class="flex items-center gap-2 mb-1">
+<span class="material-symbols-outlined text-primary text-lg">military_tech</span>
+<p class="text-slate-600 dark:text-slate-400 text-sm font-medium">Challenges</p>
+</div>
+<div class="flex items-baseline gap-2">
+<p class="text-2xl font-bold">48</p>
+<p class="text-green-600 text-xs font-bold">+12%</p>
+</div>
+</div>
+</section>
+<!-- Activity Heatmap Mockup -->
+<section class="p-4 mt-4">
+<div class="bg-white dark:bg-slate-800/50 p-4 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700">
+<div class="flex justify-between items-center mb-4">
+<p class="text-sm font-bold text-slate-900 dark:text-slate-100">Activity History</p>
+<p class="text-xs text-slate-500">Last 30 Days</p>
+</div>
+<div class="grid grid-cols-7 gap-2">
+<!-- Generating a simple grid representation -->
+<div class="h-4 bg-primary rounded-sm opacity-20"></div>
+<div class="h-4 bg-primary rounded-sm opacity-40"></div>
+<div class="h-4 bg-primary rounded-sm opacity-100"></div>
+<div class="h-4 bg-primary rounded-sm opacity-60"></div>
+<div class="h-4 bg-primary rounded-sm opacity-20"></div>
+<div class="h-4 bg-primary rounded-sm opacity-80"></div>
+<div class="h-4 bg-primary rounded-sm opacity-100"></div>
+<div class="h-4 bg-primary rounded-sm opacity-100"></div>
+<div class="h-4 bg-primary rounded-sm opacity-60"></div>
+<div class="h-4 bg-primary rounded-sm opacity-10"></div>
+<div class="h-4 bg-primary rounded-sm opacity-100"></div>
+<div class="h-4 bg-primary rounded-sm opacity-40"></div>
+<div class="h-4 bg-primary rounded-sm opacity-80"></div>
+<div class="h-4 bg-primary rounded-sm opacity-100"></div>
+</div>
+</div>
+</section>
+<!-- Today's Call to Action -->
+<section class="p-4">
+<div class="bg-gradient-to-r from-primary to-orange-400 p-6 rounded-xl text-white shadow-lg shadow-primary/20">
+<div class="flex items-start gap-4">
+<div class="bg-white/20 p-2 rounded-lg">
+<span class="material-symbols-outlined text-white text-2xl">auto_stories</span>
+</div>
+<div class="flex-1">
+<h3 class="text-lg font-bold leading-snug">Today is a new page</h3>
+<p class="text-white/80 text-sm mt-1 mb-4">You haven't sparked any growth today. Ready for your next challenge?</p>
+<button class="bg-white text-primary px-6 py-2 rounded-lg text-sm font-bold hover:bg-slate-50 transition-colors">
+                            Start Today's Challenge
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Growth Timeline -->
+<section class="p-4 mb-24">
+<h3 class="text-lg font-bold mb-6 text-slate-900 dark:text-slate-100 px-2">Growth Timeline</h3>
+<div class="relative space-y-8 before:content-[''] before:absolute before:left-[19px] before:top-0 before:bottom-0 before:w-0.5 before:bg-primary/20">
+<!-- Timeline Item 1 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 size-10 rounded-full bg-primary flex items-center justify-center text-white ring-4 ring-background-light dark:ring-background-dark z-0">
+<span class="material-symbols-outlined text-xl">self_improvement</span>
+</div>
+<div>
+<p class="text-xs font-bold text-primary uppercase tracking-widest mb-1">Yesterday</p>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-bold text-slate-900 dark:text-slate-100">10 Minute Deep Focus</h4>
+<span class="px-2 py-0.5 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 text-[10px] font-bold rounded uppercase">Discipline</span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400">Completed a distraction-free work session. Focused on high-priority tasks.</p>
+<div class="mt-3 flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm font-fill">bolt</span>
+<span class="text-xs font-bold">+50 Sparks</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary ring-4 ring-background-light dark:ring-background-dark z-0">
+<span class="material-symbols-outlined text-xl">fitness_center</span>
+</div>
+<div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">Oct 24, 2023</p>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-bold text-slate-900 dark:text-slate-100">Sunset Walk</h4>
+<span class="px-2 py-0.5 bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400 text-[10px] font-bold rounded uppercase">Health</span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400">Walked 2 miles outdoors without using my phone. Reflected on weekly goals.</p>
+<div class="mt-3 flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm font-fill">bolt</span>
+<span class="text-xs font-bold">+35 Sparks</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative pl-12">
+<div class="absolute left-0 top-1 size-10 rounded-full bg-primary/20 flex items-center justify-center text-primary ring-4 ring-background-light dark:ring-background-dark z-0">
+<span class="material-symbols-outlined text-xl">menu_book</span>
+</div>
+<div>
+<p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-1">Oct 23, 2023</p>
+<div class="bg-white dark:bg-slate-800 p-4 rounded-xl border border-slate-200 dark:border-slate-700 shadow-sm">
+<div class="flex justify-between items-start mb-2">
+<h4 class="font-bold text-slate-900 dark:text-slate-100">Morning Reading</h4>
+<span class="px-2 py-0.5 bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 text-[10px] font-bold rounded uppercase">Knowledge</span>
+</div>
+<p class="text-sm text-slate-600 dark:text-slate-400">Read 15 pages of 'Atomic Habits'. Learnt about environment design.</p>
+<div class="mt-3 flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-sm font-fill">bolt</span>
+<span class="text-xs font-bold">+25 Sparks</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md border-t border-primary/10 px-6 py-3 flex justify-between items-center z-20">
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">bolt</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Challenges</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary transition-colors" href="#">
+<span class="material-symbols-outlined font-fill">book</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Journal</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] font-bold uppercase tracking-tight">Explore</span>
+</a>
+</nav>
+</div>
+</body></html>

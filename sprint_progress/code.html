@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f48c25",
+                        "background-light": "#f8f7f5",
+                        "background-dark": "#221910",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Social Courage Sprint Dashboard</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center p-4 justify-between max-w-2xl mx-auto">
+<div class="text-primary flex size-10 items-center justify-center rounded-full bg-primary/10">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-tight flex-1 text-center">Social Courage Sprint</h2>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 cursor-pointer items-center justify-center rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-2xl mx-auto pb-24">
+<!-- Progress Section -->
+<section class="p-4 mt-2">
+<div class="bg-white dark:bg-slate-800/50 rounded-xl p-6 shadow-sm border border-primary/5">
+<div class="flex gap-6 justify-between items-end mb-4">
+<div>
+<p class="text-slate-500 dark:text-slate-400 text-sm font-medium uppercase tracking-wider">Sprint Progress</p>
+<p class="text-2xl font-bold text-primary">Day 3 of 7</p>
+</div>
+<p class="text-slate-900 dark:text-slate-100 text-sm font-bold bg-primary/20 px-3 py-1 rounded-full">43% Complete</p>
+</div>
+<div class="h-3 w-full rounded-full bg-primary/10 overflow-hidden">
+<div class="h-full rounded-full bg-primary" style="width: 43%;"></div>
+</div>
+<p class="mt-4 text-slate-600 dark:text-slate-300 text-sm italic">"Growth begins at the end of your comfort zone. You're almost halfway there!"</p>
+</div>
+</section>
+<!-- Current Challenge -->
+<section class="px-4 py-2">
+<h3 class="text-lg font-bold mb-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">bolt</span>
+                Today's Challenge
+            </h3>
+<div class="flex flex-col items-stretch justify-start rounded-xl overflow-hidden shadow-md bg-white dark:bg-slate-800 border border-primary/10">
+<div class="w-full bg-center bg-no-repeat aspect-video bg-cover relative" data-alt="People interacting warmly in a sunny public park square" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWpZTiwkobL65tf-wsQ-_EJpVW51bXjfJKg1sItVmOjhcoek8HDYtqwt307bg8nQpa0maskHLMV1kEvTeUyaMuW9o9q03frAPxh-R1wZ1fjZhfMW5r1FwwLW_GG2doq6w85sHOBdCU-8xIdFgJaSdEzYlWiKS3L_4ORs7DHilLJtdDhZ4nvCdW0RU1HhVVphZ6uN6Ov-ehya5pxQPmlfmkSat1R7u7VI0ZR2uQ7Bqt61iyoniSm7KMFhvz0JsCshkH1Od7W2Vvrw");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
+<span class="bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest">Active Now</span>
+</div>
+</div>
+<div class="flex w-full grow flex-col items-stretch justify-center gap-3 p-6">
+<p class="text-slate-900 dark:text-slate-100 text-xl font-bold leading-tight">Public Compliment</p>
+<p class="text-slate-600 dark:text-slate-400 text-base leading-relaxed">Give a genuine, specific compliment to a stranger in a public setting. Notice your internal resistance and proceed anyway.</p>
+<div class="flex items-center gap-4 py-2 border-t border-slate-100 dark:border-slate-700 mt-2">
+<div class="flex items-center gap-1 text-slate-500 text-sm">
+<span class="material-symbols-outlined text-lg">schedule</span>
+                            5-10 mins
+                        </div>
+<div class="flex items-center gap-1 text-slate-500 text-sm">
+<span class="material-symbols-outlined text-lg">psychology</span>
+                            Medium Difficulty
+                        </div>
+</div>
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg transition-colors shadow-lg shadow-primary/20">
+                        Complete Challenge
+                    </button>
+</div>
+</div>
+</section>
+<!-- Countdown -->
+<section class="px-4 py-4">
+<div class="bg-primary/5 border border-primary/20 rounded-xl p-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">timer</span>
+<div>
+<p class="text-xs font-bold uppercase tracking-widest text-primary/70">Time Remaining</p>
+<p class="text-xl font-bold text-slate-900 dark:text-slate-100">14:22:05</p>
+</div>
+</div>
+<button class="text-primary font-bold text-sm hover:underline">Set Reminder</button>
+</div>
+</section>
+<!-- Invite Friends -->
+<section class="px-4 py-4">
+<div class="bg-slate-900 dark:bg-primary/20 text-white rounded-xl p-6 flex flex-col md:flex-row items-center gap-6">
+<div class="flex-1 text-center md:text-left">
+<h4 class="text-xl font-bold mb-1">Crave more courage?</h4>
+<p class="text-slate-300 dark:text-slate-100 text-sm">Sprint with friends and double your growth rate. Invite 3 friends to unlock the 'Elite Communicator' badge.</p>
+</div>
+<button class="bg-white text-slate-900 font-bold px-6 py-3 rounded-lg flex items-center gap-2 shrink-0">
+<span class="material-symbols-outlined">group_add</span>
+                    Invite Friends
+                </button>
+</div>
+</section>
+<!-- Sprint History -->
+<section class="px-4 py-4">
+<div class="flex items-center justify-between mb-4">
+<h3 class="text-lg font-bold">Sprint History</h3>
+<button class="text-primary text-sm font-bold">View All</button>
+</div>
+<div class="space-y-3">
+<!-- Day 2 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/40 p-4 rounded-xl border border-slate-100 dark:border-slate-700">
+<div class="size-12 rounded-full bg-green-500/10 text-green-500 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div class="flex-1">
+<p class="text-xs font-bold text-slate-400 uppercase">Day 2</p>
+<p class="font-bold">Eye Contact Challenge</p>
+</div>
+<span class="text-slate-400 text-sm">Yesterday</span>
+</div>
+<!-- Day 1 -->
+<div class="flex items-center gap-4 bg-white dark:bg-slate-800/40 p-4 rounded-xl border border-slate-100 dark:border-slate-700">
+<div class="size-12 rounded-full bg-green-500/10 text-green-500 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">check_circle</span>
+</div>
+<div class="flex-1">
+<p class="text-xs font-bold text-slate-400 uppercase">Day 1</p>
+<p class="font-bold">Ask for a Discount</p>
+</div>
+<span class="text-slate-400 text-sm">2 days ago</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-background-light dark:bg-background-dark border-t border-primary/10 z-50">
+<div class="flex max-w-2xl mx-auto px-4 pb-6 pt-2">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-[1]">dashboard</span>
+<p class="text-xs font-bold tracking-tight">Dashboard</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">bolt</span>
+<p class="text-xs font-medium tracking-tight">Challenges</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">history</span>
+<p class="text-xs font-medium tracking-tight">History</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<p class="text-xs font-medium tracking-tight">Profile</p>
+</a>
+</div>
+</nav>
+</body></html>
